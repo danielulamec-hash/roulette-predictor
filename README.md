@@ -6,7 +6,7 @@
 
 - **Runden:** sechs gemessene Runden einer Gratis-Demo, gezeichnet aus den Messwerten, mit dem ganzen Weg der Kugel
 - **Simulator:** Runden an einem gerechneten Kessel
-- **Kamera:** Handy fest über einem Übungskessel befestigen und den ganzen Kessel zeigen
+- **Kamera:** Handy fest über einem Übungskessel befestigen und den ganzen Kessel zeigen; auf einen Bildschirm mit der Demo gerichtet, liest sie Kugel und Ergebnis
 - **Video:** eine Aufnahme öffnen
 - **Bildschirm teilen:** nur am Computer, in Chrome oder Edge
 

@@ -22,7 +22,7 @@
 :root{color-scheme:light;--felt:#12594a;--felt-lit:#1e7462;--felt-deep:#0a3f34;--ivory:#f7f0df;--ivory-low:#ece2cb;--ink:#1f1b16;--soft:#655b4b;--line:#cfc3a8;--on-felt:#f7f0df;--on-felt-soft:#cfe0d5;--red:#b0182a;--black:#201c18;--green:#0f6b46;
 --title:"Bodoni Moda",Didot,"Bodoni 72","Playfair Display",Georgia,serif;--text:Barlow,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--narrow:"Barlow Condensed","Arial Narrow",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{background:var(--felt-deep)}
+html{background:var(--felt-deep);-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 body{margin:0;color:var(--on-felt);font:400 17px/1.5 var(--text);overflow-x:clip;background:var(--felt)}
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 .12 0 0 0 0 .08 0 0 0 .5 -.08'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(120% 95% at 22% 8%,var(--felt-lit),var(--felt) 48%,var(--felt-deep))}
 main{max-width:1480px;margin:auto;padding:0 28px 40px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(400px,.92fr);gap:0 36px}
@@ -78,6 +78,7 @@ figure{margin:0}figcaption{padding:7px 0 0;font-size:15px;line-height:1.35;color
 #linekey{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:center;margin:14px 0 0;font-size:15px;line-height:1.35;color:var(--on-felt-soft)}#linekey[hidden]{display:none}#linekey span{display:inline-flex;align-items:center;gap:9px}#linekey span[hidden]{display:none}#linekey i{width:26px;height:0;border-top:3px solid #ffd453}#linekey [data-kind=told] i{border-top:2.5px dashed #f7f0df}#linekey [data-kind=maybe] i{border-top:1.5px solid rgba(247,240,223,.75)}
 #controls{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:18px 0 0}
 button,select{font:600 17px/1.1 var(--text);min-height:46px;padding:0 18px;border-radius:4px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+button,select,input,nav{touch-action:manipulation}button{-webkit-user-select:none;user-select:none}
 button.main{background:var(--ivory);color:var(--felt-deep);border-color:var(--ivory)}
 #controls button:hover,#more button:hover{background:rgba(247,240,223,.14)}button.main:hover{background:#fff!important}
 button:active{transform:translateY(1px)}button:disabled{opacity:.55;cursor:default}
@@ -124,6 +125,8 @@ footer{grid-column:1/-1;margin-top:26px;padding-top:16px;border-top:1px solid rg
 /* phones: the views in a bar under the thumb, the call beside or right below the wheel */
 @media(max-width:820px),(max-height:520px) and (max-width:1000px){
 body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+/* on the Home Screen the page runs up behind the clock */
+body::after{content:"";position:fixed;z-index:7;left:0;right:0;top:0;height:env(safe-area-inset-top);background:var(--felt-deep)}
 main,main:not([data-view=hits]){padding:0 calc(14px + env(safe-area-inset-right)) 24px calc(14px + env(safe-area-inset-left))}
 header{flex-wrap:nowrap;align-items:baseline;gap:12px;padding:calc(9px + env(safe-area-inset-top)) 0 5px}h1{font-size:25px}#tag{display:block;margin:0;font-size:14px;line-height:1.2;text-align:right;color:var(--on-felt-soft)}
 nav{position:fixed;z-index:6;left:0;right:0;bottom:0;flex-wrap:nowrap;margin:0;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background:var(--felt-deep);box-shadow:0 -1px 0 rgba(247,240,223,.2),0 -10px 24px rgba(0,20,14,.3)}
@@ -155,7 +158,7 @@ nav button{grid-auto-flow:column;justify-content:center;align-items:center;min-h
 @media(max-height:520px) and (min-width:560px) and (max-width:1000px){[data-films=no] main[data-view=hits] #replay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:0 22px}[data-films=no] #replay>:nth-child(n){grid-column:1/-1}
 [data-films=no] #replay>.views{grid-area:1/1/4/2;margin:0;align-self:start}[data-films=no] #replay>.top{grid-area:1/2;margin:0;display:block}[data-films=no] #picks{margin:8px 0 0;justify-content:space-between}[data-films=no] #picks .n{flex:1 1 0;max-width:58px;height:40px;min-height:40px}[data-films=no] .top h2{font-size:23px}[data-films=no] .top p{font-size:14px;line-height:1.35}
 [data-films=no] #replay>#bar{grid-area:2/2;margin:4px 0 0;grid-template-columns:auto minmax(0,1fr)}[data-films=no] #bar .time{grid-column:1/-1;grid-row:1}[data-films=no] #bar{column-gap:8px}[data-films=no] #tempo{width:100%}[data-films=no] #replay>#source{grid-area:3/2;margin:8px 0 0;font-size:14px}
-[data-films=no] #twin{width:min(100%,max(200px,calc(100svh - 100px)))}[data-films=no] .hud dd{font-size:22px}[data-films=no] .hud dt{font-size:13px;max-width:78px}[data-films=no] .hud .n{height:27px;min-width:34px;font-size:18px}}
+[data-films=no] #twin{width:min(100%,max(200px,calc(100svh - 100px)))}[data-films=no] .hud dd{font-size:22px}[data-films=no] .hud dt{font-size:13px;max-width:78px}[data-films=no] .hud div:nth-child(4) dt{max-width:94px}[data-films=no] .hud .n{height:27px;min-width:34px;font-size:18px}}
 @media(max-width:350px){#tag{display:none}[data-films=no] .top h2{font-size:22px}[data-films=no] .top p{font-size:14px}nav button{font-size:12px}}
 @media(prefers-reduced-motion:reduce){button:active{transform:none}}
 </style></head><body>
@@ -210,6 +213,7 @@ nav button{grid-auto-flow:column;justify-content:center;align-items:center;min-h
 <li>Ein neuer Kessel ist unbekannt. Die ersten Runden dienen dem Lernen, Zahlen erscheinen danach.</li>
 <li>Gewertet wird das Zentrum: eine Zahl und drei Nachbarn auf jeder Seite. Zufall trifft es in 18,9 von 100 Runden, ab 19,4 bliebe rechnerisch ein Gewinn.</li>
 <li>Es wird nur mit gedachten Chips gerechnet. Spiele aus einem Zufallsgenerator lassen sich nicht vorhersagen.</li>
+<li class="web">Kamera auf den Bildschirm mit der Demo: Handy ruhig hinstellen, der ganze Bildschirm im Bild. Gelesen werden Kugel und Ergebnis, die Ansage kommt dabei erst nach Setzschluss.</li>
 <li class="web">Demo am Handy: Live mitlesen geht am PC, denn am Handy läuft immer nur eine Seite vorn. Eine Runde lässt sich aber als Bildschirmaufnahme sichern und hier unter „Video“ öffnen. Erprobt ist bisher die Ansicht der Demo am PC.</li></ul></section>
 </div>
 <footer><p>Nur zum Üben, ohne Geld. Kamerabilder und Videos bleiben auf diesem Gerät.<span class="web"> <a href="lizenzen.txt">Lizenzen</a></span></p><p class="web install">Als App am iPhone: in Safari auf Teilen tippen, dann „Zum Home-Bildschirm“. Danach läuft sie auch ohne Netz.</p></footer>
@@ -15509,7 +15513,7 @@ nav button{grid-auto-flow:column;justify-content:center;align-items:center;min-h
     overlay(o);
     const l = engine.live;
     if (source === "camera" || source === "screen") slow = fps < 24 ? slow + 1 : 0;
-    status({ waiting: l.note ? NOTES[l.note] ?? l.note : live.told && !after ? "Ansage steht. Die Kugel l\xE4uft noch." : "Kessel erkannt. Warte auf den Wurf.", tracking: "Die Kugel l\xE4uft.", called: "Ansage steht.", settling: "Die Kugel ist gefallen. Lese das Ergebnis.", result: "Runde beendet." }[engine.phase] + (slow > 60 ? " Zu wenige Bilder je Sekunde f\xFCr gute Ansagen." : ""));
+    status({ waiting: l.note ? NOTES[l.note] ?? l.note : live.told && !after ? "Ansage steht. Die Kugel l\xE4uft noch." : "Kessel erkannt. Warte auf den Wurf.", tracking: "Die Kugel l\xE4uft.", called: live.told || l.bet && engine.memory.spins.length ? "Ansage steht." : "Die Kugel l\xE4uft.", settling: "Die Kugel ist gefallen. Lese das Ergebnis.", result: "Runde beendet." }[engine.phase] + (slow > 60 ? " Zu wenige Bilder je Sekunde f\xFCr gute Ansagen." : ""));
     if (performance.now() - drawn > 100 || engine.phase !== before) drawCall();
   }
   var status = (s) => text2("status", s);

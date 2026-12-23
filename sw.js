@@ -1,5 +1,5 @@
 // Keeps the page on the device, so that it also opens without a network. With a network the newest version wins.
-const CACHE = 'roulette-predictor-2abf2569618b', FILES = ['./', 'manifest.webmanifest', 'icon-32.png', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'lizenzen.txt'], PATIENCE = 4000;
+const CACHE = 'roulette-predictor-eef1eca3644a', FILES = ['./', 'manifest.webmanifest', 'icon-32.png', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'lizenzen.txt'], PATIENCE = 4000;
 
 addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => skipWaiting())));
 // Other pages of the same account share this storage: only old versions of this page are thrown away.
