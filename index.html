@@ -52,7 +52,7 @@ figure{margin:0}figcaption{padding:9px 0 0;font-size:16px;line-height:1.35;color
 #done:not([hidden])~.hud div:nth-child(n+3){visibility:hidden}#done{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:10px;white-space:nowrap}#done button{background:rgba(8,24,19,.88)}#done button.main{background:var(--ivory)}
 #now{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;margin:14px auto 0;min-height:32px}#now p{margin:0;max-width:none}#nowt{font:600 25px/1.25 var(--title);font-variant-numeric:lining-nums}#nows{color:var(--on-felt-soft)}#now[data-stage=called] #nowt,#now[data-stage=done] #nowt{color:#8fe3b4}#now[data-stage=closing] #nowt{color:#ffd65a}
 #now,#deck,#live{max-width:max(860px,calc((100vh - 410px)*2.59 + 28px))}
-#deck{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 20px;margin:6px auto 0}#bar{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0 18px}#knobs{display:flex;align-items:center;gap:6px}
+#deck{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 20px;margin:6px auto 0}#bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:0 18px}#knobs{display:flex;align-items:center;gap:6px}
 #tabs{display:none}#live{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.2fr) minmax(0,.95fr);gap:0 36px;margin:20px auto 0}#live h2{font-size:21px;margin:0 0 8px}#live p{margin:8px 0 0;font-size:15px;line-height:1.4;color:var(--on-felt-soft)}
 #curve,#fan{display:block;width:100%;height:200px;touch-action:pan-y}#curve{cursor:ew-resize}#fan{cursor:pointer}
 #events{list-style:none;margin:0;padding:0;max-height:262px;overflow-y:auto}#events li{margin:0;max-width:none;border-bottom:1px solid rgba(247,240,223,.16)}#events button{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:0 8px;align-items:center;width:100%;min-height:36px;padding:5px 0;border:0;border-radius:0;text-align:left;font-size:15px;font-weight:400;line-height:1.3}#events time{color:var(--on-felt-soft);font-variant-numeric:tabular-nums}#events .n{width:32px;height:26px;font-size:16px}#events li[data-kind=call] button,#events li[data-kind=touch] button,#events li[data-kind=rest] button{font-weight:600}#events li[data-kind=call] span:not(.n){color:#8fe3b4}#events li[data-kind=touch] span:not(.n){color:#ffd65a}
@@ -77,7 +77,7 @@ figure{margin:0}figcaption{padding:9px 0 0;font-size:16px;line-height:1.35;color
 #feed{position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none}
 #play{position:sticky;top:0;align-self:start}main[data-view=hits]>:is(#play,#card,#more),main:not([data-view=hits])>#replay{display:none}
 #stage{position:relative;display:grid;place-items:center}
-#wheel{display:block;width:min(100%,calc(100vh - 210px));aspect-ratio:1;filter:drop-shadow(0 26px 30px rgba(0,20,14,.5))}
+#wheel{display:block;width:min(100%,calc(100vh - 290px));aspect-ratio:1;filter:drop-shadow(0 26px 30px rgba(0,20,14,.5))}
 #shot{position:absolute;right:0;bottom:0;margin:0;width:auto;max-width:30%;padding:0;border:0;border-radius:4px;background:#0b231c;box-shadow:0 0 0 2px var(--ivory),0 14px 26px rgba(0,20,14,.5);overflow:hidden;cursor:zoom-in;display:block;line-height:0;min-height:0}
 #shot canvas{display:block;width:auto;height:auto;max-width:100%;max-height:150px}
 #stage.look #shot{position:static;width:auto;max-width:100%;cursor:crosshair}#stage.look #shot canvas{max-height:calc(100vh - 220px);width:auto;max-width:100%}#stage.look #wheel{display:none}
@@ -141,7 +141,7 @@ nav button::after{left:50%;right:auto;top:0;bottom:auto;width:44px;margin-left:-
 nav svg{display:block;width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}nav .dot{fill:currentColor}nav .more{display:none}
 #play{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;position:static}
 #status{grid-column:1;grid-row:1;padding:5px 0;font-size:16px;line-height:1.3;min-height:0}#controls{grid-column:2;grid-row:1;padding:4px 0;min-height:46px}#controls button{flex:none;min-height:38px;padding:0 14px;font-size:15px}
-#stage,#linekey,#msg{grid-column:1/-1}#wheel{width:min(100%,max(240px,calc(100svh - 372px)))}#stage.look #shot canvas{max-height:max(220px,calc(100svh - 340px))}#shot canvas{max-height:84px}
+#livebox,#linekey,#msg{grid-column:1/-1}#wheel{width:min(100%,max(240px,calc(100svh - 428px)))}#stage.look #shot canvas{max-height:max(220px,calc(100svh - 340px))}#shot canvas{max-height:84px}
 #linekey{margin:8px 0 0;font-size:14px;gap:2px 16px}#msg{margin:8px 0 0;text-align:left}
 #card{margin:12px -14px 0;border-radius:0}section{padding:18px 16px}#callbox{padding-top:14px}#nums{margin:8px -4px 6px;min-height:0}#nums:empty{display:none}
 #more{margin-top:24px}
@@ -157,36 +157,53 @@ html:not([data-web]) .web{display:none}
 #which{display:none}#picks{order:1;justify-content:space-between;gap:7px;margin:2px 0 9px}#picks .n{flex:1 1 0;width:auto;max-width:86px;height:38px;min-height:38px;font-size:21px}
 #filmbox{order:2;position:sticky;top:env(safe-area-inset-top);z-index:3;margin:0 -14px;box-shadow:0 10px 18px rgba(0,30,22,.45)}.pane{aspect-ratio:1056/612;border-radius:0;box-shadow:none}
 .hud dd{font-size:24px;white-space:nowrap}.hud small{font-size:13px;margin-left:3px}.hud dt{font-size:13px;line-height:1.2}.hud .n{height:26px;min-width:34px;font-size:18px}.hud div:nth-child(1),.hud div:nth-child(3){left:12px}.hud div:nth-child(2),.hud div:nth-child(4){right:12px}.hud div:nth-child(-n+2){top:9px}.hud div:nth-child(n+3){bottom:9px}
-#now{order:3;display:block;margin:9px 0 0;min-height:64px}#nowt{font-size:21px;line-height:1.2}#nows{font-size:15px;line-height:1.35;margin-top:2px!important}
+#now{order:3;display:block;margin:7px 0 0;min-height:27px}#nowt{font-size:21px;line-height:1.25}#nows{display:none}
 #bar{order:4;gap:0 12px;margin:0}.time{height:60px}#ticks{font-size:13px}
 #tabs{order:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:2px 0 0;background:var(--felt-deep);border-radius:5px;padding:3px}#tabs button{min-height:38px;padding:0;border:0;border-radius:3px;font-size:15px;font-weight:600;color:var(--on-felt-soft)}#tabs [aria-selected=true]{background:var(--ivory);color:var(--felt-deep)}
 #twinbox,#live>div{order:6;margin:12px 0 0;min-height:250px}#live h2{display:none}#twin{width:min(100%,max(236px,calc(100svh - 440px - env(safe-area-inset-top) - env(safe-area-inset-bottom))));margin:auto}figcaption{font-size:15px;min-height:42px;padding-top:7px}
 #replay:not([data-pane=wheel]) #twinbox,#replay:not([data-pane=speed]) .speed,#replay:not([data-pane=odds]) .odds,#replay:not([data-pane=log]) .log{display:none}
-#curve,#fan{height:clamp(150px,calc(100svh - 500px),250px)}#events{max-height:none;overflow:visible}#events button{min-height:42px;font-size:16px}
-#knobs{order:7;margin:14px 0 0}#knobs label{flex:1}#tempo{width:100%}#rate{order:8;margin:18px 0 0;font-size:15px;line-height:1.4;color:var(--on-felt-soft)}#why2,#roll,#often{order:9}#why2{padding:18px 16px;margin-top:14px}
+#curve,#fan{height:clamp(140px,calc(100svh - 516px),250px)}#events{max-height:none;overflow:visible}#events button{min-height:42px;font-size:16px}
+.cband{height:54px;margin-top:0}#filmbox:not(.full) .cband{width:calc(100% - 28px);margin:0 14px}#filmbox:not(.full){background:var(--felt)}.tofull span{display:none}.tofull{width:46px;padding:0!important}#controls{display:flex}#knobs{order:7;margin:14px 0 0}#knobs label{flex:1}#tempo{width:100%}#rate{order:8;margin:18px 0 0;font-size:15px;line-height:1.4;color:var(--on-felt-soft)}#why2,#roll,#often{order:9}#why2{padding:18px 16px;margin-top:14px}
 #done{bottom:44px;gap:8px}#done button{min-height:42px;padding:0 14px;font-size:16px}
 }
 /* a phone on its side: film on the left, the rest beside it */
 @media(max-height:520px) and (min-width:560px) and (max-width:1000px){
 #replay{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);grid-template-rows:repeat(5,auto) 1fr;gap:0 20px}#replay>*,.views>*,#live>*,#deck>*,.top>*{grid-column:2}
 #filmbox{grid-column:1;grid-row:1/7;align-self:start;margin:0;top:0}.pane{border-radius:4px}#picks{margin-top:0}#now{margin-top:0}#tabs button{min-height:34px}#twin{width:min(100%,max(200px,calc(100svh - 90px)))}
-#rate,#why2,#roll,#often{grid-column:1/-1}
+#rate,#why2,#roll,#often{grid-column:1/-1}#ticks .left span{display:none}
 }
 @media(max-width:350px){#tag{display:none}nav button{font-size:12px}}
 @media(prefers-reduced-motion:reduce){button:active{transform:none}}
+/* band of time below the picture, and the view in full screen */
+.rig{position:relative}.cband{display:block;width:100%;height:72px;margin-top:8px}.rig>:is(.cbar,.cdial,.cplate,.csay,.cfan,.cmini,.cnote,.cflash,.chint){display:none}
+.tofull{display:inline-flex;align-items:center;justify-content:center;gap:9px}.tofull svg,.ckey svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#deck .tofull svg{display:block;fill:none}
+html.fulls,html.fulls body{overflow:hidden}html.fulls body::after{display:none}
+.full{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;align-self:stretch!important;justify-self:stretch!important;z-index:50!important;margin:0!important;max-width:none!important;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);overflow:hidden;box-shadow:none!important;color:var(--on-felt);background:radial-gradient(110% 90% at 30% 20%,#0d3b30,#062219 55%,#03120d);touch-action:none;-webkit-user-select:none;user-select:none}
+.full .rig{position:absolute;left:0;top:0;transform-origin:0 0}.full .rig>*{position:absolute;margin:0;display:block}.full .rig>:is(.cband,.cdial,.cfan){height:auto}
+.full .pane{aspect-ratio:auto;border-radius:0;box-shadow:0 0 60px rgba(0,0,0,.6)}.full .shot{touch-action:none}
+.full .rig>#stage{display:grid;place-items:center}.full #wheel{width:var(--least)}.full #shot{max-width:34%}.full #stage.look #shot canvas{max-height:var(--least)}
+.full .rig>.cbar{display:flex;align-items:center;gap:6px}.cname{flex:1;margin:0;font-size:15px;line-height:1.2;color:var(--on-felt-soft)}.ckey{flex:none;display:grid;place-items:center;width:42px;min-height:42px;padding:0;border:0;border-radius:4px;background:rgba(247,240,223,.1);color:var(--ivory)}.ckey:hover{background:rgba(247,240,223,.22)}
+.cplate>p{margin:0 0 5px;font-size:15px;line-height:20px;font-weight:600;color:#8fe3b4}.cnums{display:flex;gap:3px}.cnums .n{flex:1 1 0;min-width:0;height:auto;aspect-ratio:.8;font-size:clamp(15px,1.5vw,27px)}.rig[data-size=klein] .cnums .n{font-size:16px}.cnums .n:nth-child(4){box-shadow:0 0 0 2px #8fe3b4}.cplate[data-empty=true] .cnums{height:26px;border-radius:3px;background:repeating-linear-gradient(90deg,rgba(247,240,223,.14) 0 calc((100% - 18px)/7),transparent 0 calc((100% - 18px)/7 + 3px))}
+.csay{overflow:hidden}.csay p{margin:0;max-width:none}.csay .chead{font:600 clamp(20px,1.9vw,30px)/1.18 var(--title);font-variant-numeric:lining-nums}.csay .cline{margin-top:6px;font-size:clamp(15px,1.15vw,18px);line-height:1.4;color:var(--on-felt-soft)}.rig[data-size=klein] .chead{font-size:18px}.rig[data-size=klein][data-form=quer] .cline{display:none}
+.full .rig>.cnote{display:flex;align-items:flex-end;max-width:none;font-size:13px;line-height:1.25;color:var(--on-felt-soft)}
+.full .rig>.cflash{display:grid;justify-items:center;align-content:start;pointer-events:none}.cmoment{display:grid;justify-items:center;padding:8px clamp(34px,6vw,110px) 12px;text-align:center;background:linear-gradient(90deg,transparent,rgba(2,14,10,.84) 16%,rgba(2,14,10,.84) 84%,transparent);animation:moment .5s cubic-bezier(.2,.9,.25,1) both}.cmoment b{font:600 clamp(30px,4.6vw,76px)/1.04 var(--title);font-variant-numeric:lining-nums;color:#fffaf0}.cmoment span{margin-top:4px;font-size:clamp(15px,1.5vw,24px);line-height:1.3;color:var(--on-felt-soft)}.cmoment[data-kind=call] b,.cmoment[data-kind=rest] b{color:#8fe3b4}.cmoment[data-kind=touch] b{color:#ffd65a}
+@keyframes moment{from{opacity:0;transform:scale(1.35);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.full .rig>.chint{display:grid;place-items:center;padding:0 17%;pointer-events:none;text-align:center;font-size:15px;line-height:1.3;color:#fffaf0;text-shadow:0 1px 4px #000,0 0 14px #000}.full .rig>.chint:empty{display:none}
+.full #done{bottom:16px}.full .hud div:nth-child(4){display:none}.full .rig[data-form=quer] .cname{font-size:17px}.full .rig[data-form=quer][data-size=klein] .cname{visibility:hidden}
+@media(prefers-reduced-motion:reduce){.cmoment{animation:none}}
 </style></head><body>
 <main data-view="hits">
 <header><h1>roulette-predictor</h1><p id="tag">Übung ohne Geld</p><nav aria-label="Ansicht"><button id="hits"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.4"/><circle cx="12" cy="12" r="1" class="dot"/></svg><span><span class="more">Echte </span>Runden</span></button><button id="sim"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="2.6"/><path d="M12 3.4v6M12 14.6v6M3.4 12h6M14.6 12h6M5.9 5.9l4.2 4.2M13.9 13.9l4.2 4.2M18.1 5.9l-4.2 4.2M10.1 13.9l-4.2 4.2"/></svg><span>Simulator</span></button><button id="scr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17v11.4h-17zM9 20h6M12 16.4V20M12 13.4V8.2M9.6 10.4 12 8l2.4 2.4"/></svg><span>Bildschirm<span class="more"> teilen</span></span></button><button id="cam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 7.6h4L9 5h6l1.6 2.6h4V19H3.4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Kamera</span></button><button id="vid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 5h17.2v14H3.4zM10 9v6l5-3z"/></svg><span>Video<span class="more"> öffnen</span></span></button></nav></header>
 <section id="replay" aria-label="Echte Runden" data-pane="wheel">
 <div class="top"><div><h2 id="which"></h2><p id="rate"></p></div><div id="picks" role="group" aria-label="Runde wählen"></div></div>
 <div class="views">
-<figure id="filmbox"><div class="pane"><div class="shot" id="shotbox"><video id="film" muted playsinline preload="auto" aria-label="Echte Aufnahme der Runde"></video><canvas id="lines" aria-hidden="true"></canvas><p id="filmnote" role="status"></p><svg id="start" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><div id="done" hidden><button id="again">Noch einmal</button><button id="another" class="main">Nächste Runde</button></div>
-<dl class="hud"><div><dd><span id="hball">–</span><small>U/s</small></dd><dt id="hballl">Kugel</dt></div><div><dd id="hunder">–</dd><dt id="hunderl">unter der Kugel</dt></div><div><dd><span id="hwheel">–</span><small>U/s</small></dd><dt>Kessel</dt></div><div><dd id="htime">–</dd><dt id="htimel">Setzschluss in</dt></div></dl></div></div></figure>
+<figure id="filmbox"><div class="rig"><div class="pane"><div class="shot" id="shotbox"><video id="film" muted playsinline preload="auto" aria-label="Echte Aufnahme der Runde"></video><canvas id="lines" aria-hidden="true"></canvas><p id="filmnote" role="status"></p><svg id="start" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><div id="done" hidden><button id="again">Noch einmal</button><button id="another" class="main">Nächste Runde</button></div>
+<dl class="hud"><div><dd><span id="hball">–</span><small>U/s</small></dd><dt id="hballl">Kugel</dt></div><div><dd id="hunder">–</dd><dt id="hunderl">unter der Kugel</dt></div><div><dd><span id="hwheel">–</span><small>U/s</small></dd><dt>Kessel</dt></div><div><dd id="htime">–</dd><dt id="htimel">Aufprall erwartet in</dt></div></dl></div></div></figure>
 <figure id="twinbox"><canvas id="twin" role="img" aria-label="Dieselbe Runde als gezeichneter Kessel von oben, mit dem ganzen Weg der Kugel und der Chance jeder Zahl"></canvas><figcaption id="mytip"></figcaption></figure>
 </div>
 <div id="now"><p id="nowt"></p><p id="nows"></p></div>
 <div id="deck"><div id="bar"><button id="go" data-icon="play" aria-label="Abspielen"><svg class="i1" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg><svg class="i2" viewBox="0 0 24 24"><path d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg><svg class="i3" viewBox="0 0 24 24"><path d="M12 5V1.8L6.8 6 12 10.2V7.2a5.4 5.4 0 1 1-5.4 5.4H4.4A7.6 7.6 0 1 0 12 5z"/></svg></button>
-<div class="time"><div id="ticks" aria-hidden="true"></div><input id="pos" type="range" min="0" max="500" step="1" value="0" aria-label="Stelle in der Aufnahme"></div></div>
+<div class="time"><div id="ticks" aria-hidden="true"></div><input id="pos" type="range" min="0" max="500" step="1" value="0" aria-label="Stelle in der Aufnahme"></div><button id="full" class="tofull" aria-label="Vollbild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Vollbild</span></button></div>
 <div id="knobs"><button id="back" aria-label="Ein Bild zurück"><svg viewBox="0 0 24 24"><path d="M6 5h2.4v14H6zM18.5 5v14L9.8 12z"/></svg></button><button id="next" aria-label="Ein Bild vor"><svg viewBox="0 0 24 24"><path d="M15.6 5H18v14h-2.4zM5.5 5v14l8.7-7z"/></svg></button><label><select id="tempo" aria-label="Tempo"><option value="auto">Zeitlupe beim Sturz</option><option value="1">Echtzeit</option><option value="0.5">Halbes Tempo</option><option value="0.2">Fünftel Tempo</option></select></label><button id="tracks" aria-pressed="true">Spuren</button></div></div>
 <div id="tabs" role="tablist" aria-label="Analyse"><button role="tab" data-to="wheel" aria-selected="true">Kessel</button><button role="tab" data-to="speed" aria-selected="false">Tempo</button><button role="tab" data-to="odds" aria-selected="false">Chancen</button><button role="tab" data-to="log" aria-selected="false">Protokoll</button></div>
 <div id="live">
@@ -205,9 +222,9 @@ html:not([data-web]) .web{display:none}
 </section>
 <div id="play">
 <p id="status" role="status"></p>
-<div id="stage"><canvas id="wheel" width="600" height="600" role="img" aria-label="Kessel von oben mit dem angesagten Zentrum"></canvas><button id="shot" type="button" aria-label="Kamerabild vergrößern oder verkleinern" hidden><canvas id="view" width="400" height="400"></canvas></button></div>
+<div id="livebox"><div class="rig"><div id="stage"><canvas id="wheel" width="600" height="600" role="img" aria-label="Kessel von oben mit dem angesagten Zentrum"></canvas><button id="shot" type="button" aria-label="Kamerabild vergrößern oder verkleinern" hidden><canvas id="view" width="400" height="400"></canvas></button></div></div></div>
 <p id="linekey" hidden><span data-kind="told"><i></i>gerechneter Weg über die Zahlen</span><span data-kind="real"><i></i>echter Weg der Kugel</span><span data-kind="maybe"><i></i>Wege, die noch möglich sind</span></p>
-<div id="controls"><button id="stop" hidden>Stopp</button></div>
+<div id="controls"><button id="stop" hidden>Stopp</button><button id="full2" class="tofull" aria-label="Vollbild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Vollbild</span></button></div>
 <input id="file" type="file" accept="video/*" multiple hidden>
 <p id="msg"></p>
 </div>
@@ -303,9 +320,9 @@ html:not([data-web]) .web{display:none}
     const det = prior.P[0] * prior.P[2] - prior.P[1] ** 2;
     const W2 = [prior.P[2] / det, -prior.P[1] / det, prior.P[0] / det];
     const model = (p, i) => p[0] + angleAfter(p[1], t[i], Math.exp(p[2]), Math.exp(p[3])) + p[4] * Math.cos(y[i]) + p[5] * Math.sin(y[i]);
-    let H = [], rms = 0;
+    let H2 = [], rms = 0;
     for (let it = 0; it < 9; it++) {
-      H = x.map(() => x.map(() => 0));
+      H2 = x.map(() => x.map(() => 0));
       const g = x.map(() => 0);
       rms = 0;
       for (let i = 0; i < t.length; i++) {
@@ -319,23 +336,23 @@ html:not([data-web]) .web{display:none}
         }
         for (let j = 0; j < 6; j++) {
           g[j] += w * J[j] * r;
-          for (let m = 0; m < 6; m++) H[j][m] += w * J[j] * J[m];
+          for (let m = 0; m < 6; m++) H2[j][m] += w * J[j] * J[m];
         }
       }
       const da = prior.m[0] - x[2], db = prior.m[1] - x[3];
-      H[2][2] += W2[0];
-      H[2][3] += W2[1];
-      H[3][2] += W2[1];
-      H[3][3] += W2[2];
+      H2[2][2] += W2[0];
+      H2[2][3] += W2[1];
+      H2[3][2] += W2[1];
+      H2[3][3] += W2[2];
       g[2] += W2[0] * da + W2[1] * db;
       g[3] += W2[1] * da + W2[2] * db;
       for (const j of [4, 5]) {
         const w = 1 / lens2.sd ** 2;
-        H[j][j] += w;
+        H2[j][j] += w;
         g[j] += w * ((j === 4 ? dir * lens2.a : lens2.b) - x[j]);
       }
-      H[1][1] += 1e-6;
-      const d = solve(H, g);
+      H2[1][1] += 1e-6;
+      const d = solve(H2, g);
       if (!d || d.some((v) => !isFinite(v))) return null;
       d[1] = Math.max(-3, Math.min(3, d[1]));
       d[2] = Math.max(-0.5, Math.min(0.5, d[2]));
@@ -345,7 +362,7 @@ html:not([data-web]) .web{display:none}
       if (Math.abs(d[0]) + Math.abs(d[1]) < 1e-5) break;
     }
     const a = Math.exp(x[2]), b = Math.exp(x[3]), end = t[t.length - 1];
-    const e2 = solve(H, [0, 0, 1, 0, 0, 0]), e3 = solve(H, [0, 0, 0, 1, 0, 0]);
+    const e2 = solve(H2, [0, 0, 1, 0, 0, 0]), e3 = solve(H2, [0, 0, 0, 1, 0, 0]);
     if (!e2 || !e3) return null;
     return {
       lens: { a: dir * x[4], b: x[5] },
@@ -366,15 +383,15 @@ html:not([data-web]) .web{display:none}
     const om = (ys[n - 1] - ys[0]) / (ts[n - 1] - ts[0]), d0 = -decelRatio * om;
     let w = ts.map(() => 1), x = [0, 0, 0], rms = 0;
     for (let it = 0; it < 3; it++) {
-      const H = [[0, 0, 0], [0, 0, 0], [0, 0, 1 / 0.01 ** 2 * 4e-4]], g = [0, 0, H[2][2] * d0];
+      const H2 = [[0, 0, 0], [0, 0, 0], [0, 0, 1 / 0.01 ** 2 * 4e-4]], g = [0, 0, H2[2][2] * d0];
       for (let i = 0; i < n; i++) {
         const u = ts[i] - at2, J = [1, u, u * u / 2];
         for (let j = 0; j < 3; j++) {
           g[j] += w[i] * J[j] * ys[i];
-          for (let m = 0; m < 3; m++) H[j][m] += w[i] * J[j] * J[m];
+          for (let m = 0; m < 3; m++) H2[j][m] += w[i] * J[j] * J[m];
         }
       }
-      const s = solve(H, g);
+      const s = solve(H2, g);
       if (!s) return null;
       x = s;
       rms = 0;
@@ -590,7 +607,7 @@ html:not([data-web]) .web{display:none}
     const KEEP = 500, steps2 = [];
     let live2 = [], begun2 = false;
     for (let i = 0; i < spots.length; i++) {
-      const next = [];
+      const next2 = [];
       if (begun2 && live2.length) {
         const here = live2.map((h) => {
           const dn = Math.max(0, n[i] - n[h.seen]), rim = h.r > 1.45;
@@ -613,24 +630,24 @@ html:not([data-web]) .web{display:none}
           good.sort((p, q) => p.cost - q.cost);
           for (const g of good.slice(0, 6)) {
             const h = live2[g.x], p = here[g.x], k = p.rim ? 0.25 : 0.6, w = g.carried ? p.turned / p.dn : h.w + k * g.e / p.dn;
-            if (Math.abs(w) < 0.45) next.push({ a: h.r < 1.16 && s.r < 1.16 ? h.a + wrap(s.a - h.a) : p.a + g.e, r: s.r, w, v: p.rim && s.r > 1.45 ? 0 : h.v + 0.6 * g.er / p.dn, cost: g.cost, seen: i, from: g.x });
+            if (Math.abs(w) < 0.45) next2.push({ a: h.r < 1.16 && s.r < 1.16 ? h.a + wrap(s.a - h.a) : p.a + g.e, r: s.r, w, v: p.rim && s.r > 1.45 ? 0 : h.v + 0.6 * g.er / p.dn, cost: g.cost, seen: i, from: g.x });
           }
         }
         live2.map((h, x) => {
           const p = here[x], a = mod(p.a, TAU);
           return { h, x, cost: h.cost + (a > TAU / 12 && a < 5 * TAU / 12 && p.r > 1.25 ? 0.15 : 1.1) };
         }).sort((p, q) => p.cost - q.cost).forEach(({ h, x, cost }) => {
-          next.push({ ...h, cost, from: x });
+          next2.push({ ...h, cost, from: x });
         });
       }
       if (i && i < 200) for (const s of spots[i]) for (const q of spots[i - 1]) {
         const w = wrap(s.a - q.a) / Math.max(1, n[i] - n[i - 1]);
-        if (s.r >= 1.45 && q.r >= 1.45 && Math.abs(w) > 0.05 && Math.abs(w) < 0.35) next.push({ a: s.a, r: s.r, w, v: 0, cost: 3 + 1.1 * i - 7 * (s.w + q.w) / 130, seen: i, from: -1 });
+        if (s.r >= 1.45 && q.r >= 1.45 && Math.abs(w) > 0.05 && Math.abs(w) < 0.35) next2.push({ a: s.a, r: s.r, w, v: 0, cost: 3 + 1.1 * i - 7 * (s.w + q.w) / 130, seen: i, from: -1 });
       }
-      if (next.length) begun2 = true;
-      next.sort((p, q) => p.cost - q.cost);
+      if (next2.length) begun2 = true;
+      next2.sort((p, q) => p.cost - q.cost);
       const known3 = /* @__PURE__ */ new Set(), kept = [];
-      for (const h of next) {
+      for (const h of next2) {
         const key = `${Math.round(mod(h.a, TAU) * 40)}/${Math.round(h.r * 30)}/${Math.round(h.w * 120)}`;
         if (known3.has(key)) continue;
         known3.add(key);
@@ -1046,15 +1063,15 @@ html:not([data-web]) .web{display:none}
       if (near3(i, w, g).c < 5) continue;
       let off = [];
       for (let it = 0; it < 3 && g.length >= 5; it++) {
-        const mid = g.reduce((s, j) => s + N5[j], 0) / g.length, a2 = fit(g.map((j) => N5[j] - mid), g.map((j) => U[j]), g.length > 7 ? 2 : 1), next = [];
+        const mid = g.reduce((s, j) => s + N5[j], 0) / g.length, a2 = fit(g.map((j) => N5[j] - mid), g.map((j) => U[j]), g.length > 7 ? 2 : 1), next2 = [];
         off = [];
         for (let j = first(mid - 26); j < m && N5[j] < mid + 26; j++) {
           const x = N5[j] - mid, p = a2[0] + a2[1] * x + (a2[2] ?? 0) * x * x;
           if (used[j] || Math.abs(p) >= 1.7 || Math.abs(U[j] - p) >= 0.09) continue;
-          next.push(j);
+          next2.push(j);
           off.push(Math.abs(U[j] - p));
         }
-        g = next;
+        g = next2;
       }
       if (g.length < 5) continue;
       const one = /* @__PURE__ */ new Map();
@@ -1303,7 +1320,7 @@ html:not([data-web]) .web{display:none}
     }
     /** `n`: number of the stream's picture, `turn`: angle of the wheel, not wrapped. `begin`: a path may still begin here. */
     push(spots, n, turn, begin) {
-      const KEEP = 400, i = this.n.push(n) - 1, live2 = this.live, next = [];
+      const KEEP = 400, i = this.n.push(n) - 1, live2 = this.live, next2 = [];
       this.turn.push(turn);
       if (live2.length) {
         const here = live2.map((h) => {
@@ -1327,23 +1344,23 @@ html:not([data-web]) .web{display:none}
           good.sort((p, q) => p.cost - q.cost);
           for (const g of good.slice(0, 6)) {
             const h = live2[g.x], p = here[g.x], k = p.rim ? 0.25 : 0.6, w = g.carried ? p.turned / p.dn : h.w + k * g.e / p.dn;
-            if (Math.abs(w) < 0.45) next.push({ a: h.r < 1.16 && s.r < 1.16 ? h.a + wrap(s.a - h.a) : p.a + g.e, r: s.r, w, v: p.rim && s.r > 1.45 ? 0 : h.v + 0.6 * g.er / p.dn, cost: g.cost, seen: i, from: g.x });
+            if (Math.abs(w) < 0.45) next2.push({ a: h.r < 1.16 && s.r < 1.16 ? h.a + wrap(s.a - h.a) : p.a + g.e, r: s.r, w, v: p.rim && s.r > 1.45 ? 0 : h.v + 0.6 * g.er / p.dn, cost: g.cost, seen: i, from: g.x });
           }
         }
         live2.map((h, x) => {
           const p = here[x], a = mod(p.a, TAU);
           return { h, x, cost: h.cost + (a > TAU / 12 && a < 5 * TAU / 12 && p.r > 1.25 ? 0.15 : 1.1) };
         }).sort((p, q) => p.cost - q.cost).forEach(({ h, x, cost }) => {
-          if (n - this.n[h.seen] < 75) next.push({ ...h, cost, from: x });
+          if (n - this.n[h.seen] < 75) next2.push({ ...h, cost, from: x });
         });
       }
       if (i && begin) for (const s of spots) for (const q of this.last) {
         const w = wrap(s.a - q.a) / Math.max(1, n - this.n[i - 1]);
-        if (s.r >= 1.36 && q.r >= 1.36 && w * this.dir > this.slow && w * this.dir < this.fast) next.push({ a: s.a, r: s.r, w, v: 0, cost: 3 + 1.1 * i - 7 * (Math.min(130, s.w) + Math.min(130, q.w)) / 130, seen: i, from: -1 });
+        if (s.r >= 1.36 && q.r >= 1.36 && w * this.dir > this.slow && w * this.dir < this.fast) next2.push({ a: s.a, r: s.r, w, v: 0, cost: 3 + 1.1 * i - 7 * (Math.min(130, s.w) + Math.min(130, q.w)) / 130, seen: i, from: -1 });
       }
-      next.sort((p, q) => p.cost - q.cost);
+      next2.sort((p, q) => p.cost - q.cost);
       const known3 = /* @__PURE__ */ new Set(), kept = [];
-      for (const h of next) {
+      for (const h of next2) {
         const key = Math.round(mod(h.a, TAU) * 40) * 1e6 + Math.round(h.r * 30) * 1e3 + Math.round(h.w * 120) + 60;
         if (known3.has(key)) continue;
         known3.add(key);
@@ -1473,9 +1490,9 @@ html:not([data-web]) .web{display:none}
       if (!this.touch) {
         const f2 = firstTouch(line2, this.dir, (p) => p.n > Math.max(this.after, line2[0].n + 5), line2.slice(-2).every((p) => p.r < 1.3));
         if (!f2) return;
-        const next = line2.filter((p) => p.n > f2.n).slice(0, 3);
-        if (f2.hidden && next.length < 2) return;
-        if (!this.fits(line2, f2, next)) {
+        const next2 = line2.filter((p) => p.n > f2.n).slice(0, 3);
+        if (f2.hidden && next2.length < 2) return;
+        if (!this.fits(line2, f2, next2)) {
           this.after = f2.n;
           return;
         }
@@ -1487,9 +1504,9 @@ html:not([data-web]) .web{display:none}
       this.line = under.map((p) => ({ t: p.t, way: this.dir * (p.x - whole), r: p.r }));
     }
     /** Can this be a touch? The ball falls at 0.42 to 0.5 turns a second, and after a touch behind the front rim it does not come out again as high as the track. */
-    fits(line2, f2, next) {
+    fits(line2, f2, next2) {
       const L = line2.filter((p) => p.n < f2.n && p.n > f2.n - 30), a = L[0], z = L[L.length - 1];
-      if (f2.hidden && next.some((p) => p.r > 1.44)) return false;
+      if (f2.hidden && next2.some((p) => p.r > 1.44)) return false;
       const speed = L.length < 5 ? 0.46 : Math.abs(z.a - a.a) / TAU / (this.time[z.i] - this.time[a.i]);
       return speed > 0.38 && speed < 0.56;
     }
@@ -2164,7 +2181,7 @@ html:not([data-web]) .web{display:none}
     }
     /** For every change speed: the best speed at the first pass, its moment, and how badly the passes seen so far fit then. */
     scan(d, L, k) {
-      const M = this.motion, F = this.much(d), n = L.length, tl = L.map((p) => (p.n - L[0].n) / PICTURES), el = L.map((p) => Math.max(p.err / PICTURES, SEEN)), sv = L.map((p) => SPEEDS * p.v), H = 3e-3, w0 = el.reduce((a2, e2) => a2 + 1 / e2 ** 2, 0);
+      const M = this.motion, F = this.much(d), n = L.length, tl = L.map((p) => (p.n - L[0].n) / PICTURES), el = L.map((p) => Math.max(p.err / PICTURES, SEEN)), sv = L.map((p) => SPEEDS * p.v), H2 = 3e-3, w0 = el.reduce((a2, e2) => a2 + 1 / e2 ** 2, 0);
       const v0 = new Float64Array(CHANGES).fill(L[0].v), t0 = new Float64Array(CHANGES), cost = new Float64Array(CHANGES), a = { t: new Float64Array(n), v: new Float64Array(n) }, b = { t: new Float64Array(n), v: new Float64Array(n) }, w = new Float64Array(n);
       for (let c = 0; c < CHANGES; c++) for (let it = 0; it < 4; it++) {
         M.run(v0[c], c, k, F, a);
@@ -2183,13 +2200,13 @@ html:not([data-web]) .web{display:none}
           for (let i = 0; i < n; i++) cost[c] += soft((a.t[i] - tl[i] + t) / el[i]) + soft((a.v[i] - L[i].v) / sv[i]);
           break;
         }
-        M.run(v0[c] + H, c, k, F, b);
+        M.run(v0[c] + H2, c, k, F, b);
         let jm = 0;
-        for (let i = 0; i < n; i++) jm += (b.t[i] - a.t[i]) / H * w[i];
+        for (let i = 0; i < n; i++) jm += (b.t[i] - a.t[i]) / H2 * w[i];
         jm /= W2;
         let up = 0, down = 1e-9;
         for (let i = 0; i < n; i++) {
-          const e2 = a.t[i] - tl[i] + t, J = (b.t[i] - a.t[i]) / H - jm, ev = (a.v[i] - L[i].v) / sv[i], Jv = (b.v[i] - a.v[i]) / H / sv[i];
+          const e2 = a.t[i] - tl[i] + t, J = (b.t[i] - a.t[i]) / H2 - jm, ev = (a.v[i] - L[i].v) / sv[i], Jv = (b.v[i] - a.v[i]) / H2 / sv[i];
           up += e2 * w[i] * J + ev * Jv;
           down += w[i] * J * J + Jv * Jv;
         }
@@ -2250,16 +2267,16 @@ html:not([data-web]) .web{display:none}
             if (live2 < 1e-9) break;
             continue;
           }
-          const ahead = t - tn, x = (REF + dir * TAU * turns[i] - wheel2.turn * this.angle(wheel2, dir, ahead)) / STEP;
+          const ahead2 = t - tn, x = (REF + dir * TAU * turns[i] - wheel2.turn * this.angle(wheel2, dir, ahead2)) / STEP;
           fine[deflector[i]][mod(Math.round(4 * x), 4 * N)] += q;
           sum += q;
-          mean2 += q * ahead;
-          when.push([ahead, q]);
+          mean2 += q * ahead2;
+          when.push([ahead2, q]);
           const g2 = group.get(i), kn = i;
           if (g2) {
             g2.p += q;
-            g2.t += q * ahead;
-          } else group.set(kn, { p: q, t: q * ahead });
+            g2.t += q * ahead2;
+          } else group.set(kn, { p: q, t: q * ahead2 });
           if (live2 < 1e-7) break;
         }
       }
@@ -2382,8 +2399,8 @@ html:not([data-web]) .web{display:none}
     }
     /** Shifts the numbers of the slowing a little towards what this round showed: as far as they are uncertain and as the round is clear. */
     adjust(q, f2) {
-      const K = this.know, d = q.dir, M = this.motion, F = this.much(d), jn = this.joint(d), r = (p) => this.resid(q, f2.k, f2.m, p, M, jn, F), e2 = r(f2.p), { J, w } = this.slopes(f2.p, e2, r), n = e2.length, H = [...KNOTS.map(() => 4e-3), 2e-4, 1e-3, 4e-3, 4e-3, 0.01, 4e-3];
-      const D = H.map((h, i) => {
+      const K = this.know, d = q.dir, M = this.motion, F = this.much(d), jn = this.joint(d), r = (p) => this.resid(q, f2.k, f2.m, p, M, jn, F), e2 = r(f2.p), { J, w } = this.slopes(f2.p, e2, r), n = e2.length, H2 = [...KNOTS.map(() => 4e-3), 2e-4, 1e-3, 4e-3, 4e-3, 0.01, 4e-3];
+      const D = H2.map((h, i) => {
         const g = [...K.g];
         g[i] += h;
         const same = i > 13 && i < 17, e22 = this.resid(q, f2.k, f2.m, f2.p, same ? M : new Motion(g), same && i < 16 ? g[d > 0 ? 14 : 15] : jn, i === 16 ? d > 0 ? 1 : g[16] : F);
@@ -3157,7 +3174,7 @@ html:not([data-web]) .web{display:none}
         }
         return ways[ways.length - 1].time;
       }, deflector = by.indexOf(Math.max(...by));
-      return { f: f2, lap, speed: coast(1 / lap, lap / 2), touch: f2 + mean2 * RATE3, early: f2 + at2(0.1) * RATE3, late: f2 + at2(0.9) * RATE3, deflector, share: by[deflector] };
+      return { f: f2, lap, speed: coast(1 / lap, lap / 2), touch: f2 + mean2 * RATE3, early: f2 + at2(0.1) * RATE3, late: f2 + at2(0.9) * RATE3, deflector, share: by[deflector], shares: by.slice(1) };
     });
   }
   function pace(h, f2) {
@@ -3217,10 +3234,15 @@ html:not([data-web]) .web{display:none}
     return [`Gefallen ist die ${h.result}`, h.off ? `${fields(h.off)} neben der angesagten ${h.centre}, also im Zentrum.` : "Genau die angesagte Zahl."];
   }
 
-  // src/panels.ts
-  var FELT = { ink: "#f7f0df", soft: "#cfe0d5", line: "rgba(247,240,223,.2)", call: "#8fe3b4", ball: "#ffd65a" };
-  var FILL = { red: "#b0182a", black: "#201c18", green: "#0f6b46" };
-  var FONT = (size2, weight = 500) => `${weight} ${size2}px Barlow,"Segoe UI",sans-serif`;
+  // src/clock.ts
+  var NOTHING = { call: null, close: null, touch: null, early: null, late: null, real: null, rest: null, deflector: null, laps: [] };
+  var TONE = { ink: "#f7f0df", soft: "#cfe0d5", faint: "rgba(247,240,223,.24)", call: "#8fe3b4", ball: "#ffd65a" };
+  var TEXT = (size2, weight = 500) => `${weight} ${size2}px Barlow,"Segoe UI",sans-serif`;
+  var TITLE = (size2) => `600 ${size2}px "Bodoni Moda",Didot,Georgia,serif`;
+  var NARROW = (size2) => `600 ${size2}px "Barlow Condensed","Arial Narrow",sans-serif`;
+  var PLATE = { red: "#b0182a", black: "#201c18", green: "#0f6b46" };
+  var de2 = (v, d = 1) => v.toFixed(d).replace(".", ",").replace("-", "\u2212");
+  var clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   function sheet(c) {
     const wide = c.clientWidth, tall = c.clientHeight, k = Math.min(2, devicePixelRatio || 1), x = c.getContext("2d");
     if (!wide || !tall) return null;
@@ -3233,6 +3255,310 @@ html:not([data-web]) .web{display:none}
     x.lineJoin = x.lineCap = "round";
     return { x, wide, tall };
   }
+  var hump = (v) => {
+    const m = v.touch, a = Math.max(0.09, (m - (v.early ?? m - 0.5)) / 1.28), b = Math.max(0.09, ((v.late ?? m + 0.5) - m) / 1.28);
+    return { a, b, at: (t) => Math.exp(-0.5 * ((t - m) / (t < m ? a : b)) ** 2) };
+  };
+  function next(v) {
+    if (v.close !== null && v.close > 0) return { label: "bis Setzschluss", seconds: v.close, tone: TONE.call };
+    if (v.real !== null) return { label: v.rest !== null ? "vom Aufprall bis zur Ruhe" : "seit dem Aufprall", seconds: v.rest !== null ? v.rest - v.real : -v.real, tone: TONE.ball };
+    if (v.touch !== null) return { label: "bis zum Aufprall", seconds: Math.max(0, v.touch), tone: TONE.ball };
+    return null;
+  }
+  function drawBand(c, v, idle = "Sobald die Kugel l\xE4uft, kommt hier der Aufprall n\xE4her.") {
+    const s = sheet(c);
+    if (!s || s.wide < 160) return;
+    const { x, wide, tall } = s, size2 = clamp(tall * 0.21, 13, 17), base2 = tall - size2 - 5, zero = Math.round(clamp(wide * 0.17, 62, 150)), end = wide - 14, ahead2 = v.real === null ? v.touch : null;
+    const span = ahead2 === null ? 15 : clamp(5 + (ahead2 - 3) * 10 / 11, 5, 16), X = (t) => t < 0 ? zero + t * (zero - 4) / 3 : zero + t * (end - zero) / span, old = (t) => t >= 0 ? 1 : clamp(1 + t / 3, 0, 1);
+    x.textBaseline = "middle";
+    const running = v.laps.length > 0 || v.touch !== null || v.real !== null || v.close !== null;
+    const fade = x.createLinearGradient(0, 0, wide, 0);
+    fade.addColorStop(0, "rgba(247,240,223,0)");
+    fade.addColorStop(zero / wide, "rgba(247,240,223,.5)");
+    fade.addColorStop(1, "rgba(247,240,223,.16)");
+    x.strokeStyle = fade;
+    x.lineWidth = 1.5;
+    x.beginPath();
+    x.moveTo(0, base2);
+    x.lineTo(wide, base2);
+    x.stroke();
+    if (!running) {
+      x.font = TEXT(size2);
+      x.fillStyle = TONE.soft;
+      x.textAlign = "center";
+      x.fillText(idle, wide / 2, base2 / 2 + 2);
+      return;
+    }
+    if (v.real === null) {
+      x.font = TEXT(13);
+      x.textAlign = "center";
+      for (let t = 1; t <= span; t++) {
+        const five = t % (span > 9 ? 5 : 1) === 0, px = X(t);
+        x.fillStyle = five ? "rgba(247,240,223,.7)" : "rgba(247,240,223,.35)";
+        x.fillRect(px - 0.75, base2 - (five ? 7 : 4), 1.5, five ? 7 : 4);
+        if (five && px < end - 14) {
+          x.fillStyle = TONE.soft;
+          x.fillText(`${t} s`, px, base2 + size2 * 0.5 + 4);
+        }
+      }
+    }
+    if (v.close !== null && v.close > 0) {
+      x.fillStyle = "rgba(143,227,180,.2)";
+      x.fillRect(zero, size2 + 4, X(v.close) - zero, base2 - size2 - 4);
+      x.fillStyle = TONE.call;
+      x.fillRect(zero, base2 - 3, X(v.close) - zero, 3);
+    }
+    if (ahead2 !== null) {
+      const h = hump(v), room = base2 - size2 - 8, high = room * clamp(0.62 * (h.a + h.b) ** -0.22, 0.34, 1), from2 = Math.max(0, ahead2 - 3.2 * h.a), to = Math.min(span, ahead2 + 3.2 * h.b), g = x.createLinearGradient(0, base2 - high, 0, base2);
+      g.addColorStop(0, "rgba(255,214,90,.95)");
+      g.addColorStop(1, "rgba(255,214,90,.12)");
+      if (to > from2) {
+        x.beginPath();
+        x.moveTo(X(from2), base2);
+        for (let i = 0; i <= 60; i++) {
+          const t = from2 + (to - from2) * i / 60;
+          x.lineTo(X(t), base2 - high * h.at(t));
+        }
+        x.lineTo(X(to), base2);
+        x.closePath();
+        x.fillStyle = g;
+        x.fill();
+      }
+      const px = X(Math.max(0, ahead2));
+      x.strokeStyle = TONE.ball;
+      x.lineWidth = 2;
+      x.beginPath();
+      x.moveTo(px, base2);
+      x.lineTo(px, base2 - high);
+      x.stroke();
+      x.font = TEXT(size2, 600);
+      x.fillStyle = TONE.ball;
+      const far = `Aufprall in ${de2(Math.max(0, ahead2))} s`, more = v.deflector ? `, Raute ${v.deflector}` : "", near3 = v.close !== null && v.close > 0 ? X(v.close) + x.measureText("Setzschluss 0,0 s").width + 26 : zero + 12, whole = x.measureText(far + more).width, say = end - near3 > whole + 8 ? far + more : far, w = x.measureText(say).width;
+      x.textAlign = "left";
+      x.fillText(say, clamp(px - w / 2, near3, end - w), size2 * 0.5 + 2);
+    }
+    const pin = (t, name, tone, side) => {
+      const o = old(t);
+      if (o <= 0) return;
+      const px = X(t);
+      x.globalAlpha = o;
+      x.strokeStyle = tone;
+      x.lineWidth = 2;
+      x.beginPath();
+      x.moveTo(px, base2);
+      x.lineTo(px, size2 + 6);
+      x.stroke();
+      x.beginPath();
+      x.moveTo(px, base2 - 5);
+      x.lineTo(px + 5, base2);
+      x.lineTo(px, base2 + 5);
+      x.lineTo(px - 5, base2);
+      x.closePath();
+      x.fillStyle = tone;
+      x.fill();
+      x.font = TEXT(size2, 600);
+      x.textAlign = side;
+      const w = x.measureText(name).width;
+      x.fillText(name, side === "left" ? clamp(px - 6, 2, wide - w - 2) : Math.max(w + 2, px + 6), size2 * 0.5 + 2);
+      x.globalAlpha = 1;
+    };
+    for (const t of v.laps) if (t > -3 && t <= 0) {
+      x.globalAlpha = old(t);
+      x.beginPath();
+      x.arc(X(t), base2, 3, 0, TAU);
+      x.fillStyle = TONE.ink;
+      x.fill();
+      x.globalAlpha = 1;
+    }
+    if (v.close !== null) {
+      if (v.close > 0) pin(v.close, `Setzschluss ${de2(v.close)} s`, TONE.ink, "left");
+      else if (v.real === null) pin(v.close, "Setzschluss", TONE.ink, "right");
+    }
+    if (v.call !== null && (v.close === null || v.close > 0)) pin(Math.min(0, v.call), "Ansage", TONE.call, "right");
+    if (v.real !== null) pin(Math.min(0, v.real), "Aufprall", TONE.ball, "right");
+    x.fillStyle = "#fff";
+    x.fillRect(zero - 1, size2 + 4, 2, base2 - size2 + 1);
+    x.beginPath();
+    x.moveTo(zero - 6, base2 + 9);
+    x.lineTo(zero + 6, base2 + 9);
+    x.lineTo(zero, base2 + 1);
+    x.closePath();
+    x.fill();
+    if (v.touch === null && v.real === null) {
+      x.font = TEXT(size2);
+      x.fillStyle = TONE.soft;
+      x.textAlign = "left";
+      x.fillText("Noch zu schnell f\xFCr eine Prognose", zero + 14, base2 * 0.5 + 4);
+    }
+  }
+  function drawFew(c, v, f2, seq, best) {
+    drawBand(c, v);
+    const x = c.getContext("2d"), wide = c.clientWidth, tall = c.clientHeight;
+    if (wide < 160 || !tall) return;
+    const size2 = clamp(tall * 0.21, 13, 17), base2 = tall - size2 - 5, zero = Math.round(clamp(wide * 0.17, 62, 150)), N5 = f2.p.length, room = wide - zero - 22, cell2 = room / N5, order = best === null ? 0 : best - (N5 >> 1);
+    x.textAlign = "left";
+    x.textBaseline = "middle";
+    x.font = TEXT(size2, 600);
+    x.fillStyle = f2.result ? TONE.call : TONE.ball;
+    x.fillText(f2.result ? `Gefallen ist die ${f2.result}` : `Noch ${f2.left} von ${N5} Zahlen im Rennen`, zero + 12, size2 * 0.5 + 2);
+    for (let i = 0; i < N5; i++) {
+      const k = ((order + i) % N5 + N5) % N5, high = Math.max(2, f2.p[k] / f2.top * (base2 - size2 - 8));
+      x.fillStyle = f2.result === seq[k] ? "#fff" : f2.called.includes(k) ? TONE.call : "rgba(247,240,223,.62)";
+      x.fillRect(zero + 12 + i * cell2, base2 - high, Math.max(1.5, cell2 - 1.5), high);
+    }
+  }
+  function drawFunnel(c, v, f2, few) {
+    const s = sheet(c);
+    if (!s || s.wide < 160 || !few.length) return;
+    const { x, wide, tall } = s, N5 = f2.p.length, size2 = clamp(tall * 0.17, 13, 17), left = 8, right = wide - 58, y0 = size2 + 10, mid = (y0 + tall - 4) / 2, half = (tall - 4 - y0) / 2, end = Math.max(1.6, few[few.length - 1][0]), X = (t) => left + Math.max(0, t) / end * (right - left), H2 = (n) => half * Math.sqrt(Math.max(0.6, n) / N5);
+    x.textBaseline = "middle";
+    x.textAlign = "left";
+    x.font = TEXT(size2, 600);
+    x.fillStyle = f2.result ? TONE.call : TONE.ball;
+    const whole = v.rest !== null && v.real !== null ? v.rest - v.real : 0;
+    x.fillText(f2.result ? whole > 0.1 ? `Entschieden ${de2(whole)} s nach dem Aufprall` : `Gefallen ist die ${f2.result}` : `Noch ${f2.left} von ${N5} Zahlen im Rennen`, left, size2 * 0.5 + 2);
+    if (f2.result && whole <= 0.1) return;
+    const last = few[few.length - 1], g = x.createLinearGradient(left, 0, right, 0);
+    g.addColorStop(0, "rgba(255,214,90,.12)");
+    g.addColorStop(1, f2.result ? "rgba(143,227,180,.95)" : "rgba(255,214,90,.9)");
+    x.beginPath();
+    few.forEach(([t, n], i) => x[i ? "lineTo" : "moveTo"](X(t), mid - H2(n)));
+    x.lineTo(X(last[0]), mid + H2(last[1]));
+    [...few].reverse().forEach(([t, n]) => x.lineTo(X(t), mid + H2(n)));
+    x.closePath();
+    x.fillStyle = g;
+    x.fill();
+    x.strokeStyle = TONE.faint;
+    x.lineWidth = 1;
+    x.beginPath();
+    x.moveTo(left, mid);
+    x.lineTo(right, mid);
+    x.stroke();
+    const px = X(last[0]);
+    x.strokeStyle = "#fff";
+    x.lineWidth = 2;
+    x.beginPath();
+    x.moveTo(px, mid - H2(last[1]) - 5);
+    x.lineTo(px, mid + H2(last[1]) + 5);
+    x.stroke();
+    x.font = TITLE(clamp(tall * 0.3, 20, 34));
+    x.fillStyle = "#fffaf0";
+    x.fillText(String(f2.result ? 1 : f2.left), px + 10, mid + 1);
+  }
+  function drawDial(c, v, f2) {
+    const s = sheet(c);
+    if (!s) return;
+    const { x, wide, tall } = s, d = Math.min(wide, tall), R = d / 2 - 6, cx = wide / 2, cy = tall / 2, top = -TAU / 4, T = 15, A2 = (t) => top + clamp(t, 0, T) / T * TAU, w = Math.max(7, R * 0.12), n = next(v), after2 = v.real !== null;
+    x.lineCap = "butt";
+    x.textAlign = "center";
+    x.textBaseline = "middle";
+    const g = x.createRadialGradient(cx, cy, R * 0.2, cx, cy, R);
+    g.addColorStop(0, "rgba(18,89,74,.55)");
+    g.addColorStop(1, "rgba(4,24,18,.82)");
+    x.beginPath();
+    x.arc(cx, cy, R + 4, 0, TAU);
+    x.fillStyle = g;
+    x.fill();
+    const arc = (a, b, tone, r = R - w / 2, width = w) => {
+      if (b <= a) return;
+      x.beginPath();
+      x.arc(cx, cy, r, a, b);
+      x.strokeStyle = tone;
+      x.lineWidth = width;
+      x.stroke();
+    };
+    if (after2) {
+      const N5 = f2.p.length, step = TAU / N5;
+      for (let i = 0; i < N5; i++) {
+        const a = top + (i - 0.5) * step, k = clamp(f2.p[i] / f2.top, 0, 1), won = f2.result !== null && k > 0.5;
+        arc(a + 0.012, a + step - 0.012, `rgba(${won ? "255,255,255" : f2.called.includes(i) ? "143,227,180" : "255,214,90"},${(0.1 + 0.9 * k ** 0.7).toFixed(3)})`, R - w / 2 - w * k / 2, w * (0.6 + k));
+      }
+      if (f2.result !== null) {
+        const h = R * 0.62;
+        x.fillStyle = PLATE[colourOf(f2.result)];
+        x.beginPath();
+        x.roundRect(cx - h * 0.56, cy - h * 0.62, h * 1.12, h, 4);
+        x.fill();
+        x.font = NARROW(h * 0.82);
+        x.fillStyle = "#fdf8ea";
+        x.fillText(f2.result, cx, cy - h * 0.1);
+        x.font = TEXT(clamp(R * 0.15, 13, 19));
+        x.fillStyle = TONE.soft;
+        x.fillText("gefallen", cx, cy + R * 0.42);
+      } else {
+        x.font = TITLE(R * 0.62);
+        x.fillStyle = "#fffaf0";
+        x.fillText(String(f2.left), cx, cy - R * 0.08);
+        x.font = TEXT(clamp(R * 0.15, 13, 19));
+        x.fillStyle = TONE.soft;
+        x.fillText(R < 80 ? "Zahlen" : "Zahlen m\xF6glich", cx, cy + R * 0.36);
+      }
+      return;
+    }
+    for (let i = 0; i < T; i++) {
+      const a = top + i * TAU / T;
+      x.strokeStyle = i % 5 ? "rgba(247,240,223,.28)" : "rgba(247,240,223,.75)";
+      x.lineWidth = i % 5 ? 1.2 : 2;
+      x.beginPath();
+      x.moveTo(cx + Math.cos(a) * (R - w - 2), cy + Math.sin(a) * (R - w - 2));
+      x.lineTo(cx + Math.cos(a) * (R - w - (i % 5 ? 6 : 10)), cy + Math.sin(a) * (R - w - (i % 5 ? 6 : 10)));
+      x.stroke();
+    }
+    arc(0, TAU, "rgba(247,240,223,.1)");
+    if (v.touch !== null) {
+      const h = hump(v), from2 = Math.max(0, v.close ?? 0);
+      arc(A2(from2), A2(v.touch), "rgba(255,214,90,.2)");
+      for (let i = 0; i < 48; i++) {
+        const a2 = v.touch - 2.6 * h.a, b = v.touch + 2.6 * h.b, t = a2 + (b - a2) * i / 48, u = t + (b - a2) / 48;
+        if (u > 0 && t < T) arc(A2(t), A2(u) + 4e-3, `rgba(255,214,90,${(0.95 * h.at((t + u) / 2)).toFixed(3)})`);
+      }
+      const a = A2(v.touch), r = R - w / 2;
+      x.beginPath();
+      x.arc(cx + Math.cos(a) * r, cy + Math.sin(a) * r, w * 0.62, 0, TAU);
+      x.fillStyle = "#fffaf0";
+      x.fill();
+      x.strokeStyle = TONE.ball;
+      x.lineWidth = 2.5;
+      x.stroke();
+    }
+    if (v.close !== null && v.close > 0) arc(A2(0), A2(v.close), TONE.call);
+    x.fillStyle = "#fff";
+    x.beginPath();
+    x.moveTo(cx, cy - R + w + 3);
+    x.lineTo(cx - 5, cy - R - 3);
+    x.lineTo(cx + 5, cy - R - 3);
+    x.closePath();
+    x.fill();
+    if (!n) {
+      x.font = TEXT(clamp(R * 0.17, 13, 20));
+      x.fillStyle = TONE.soft;
+      x.fillText("Kugel wird", cx, cy - R * 0.1);
+      x.fillText("gemessen", cx, cy + R * 0.12);
+      return;
+    }
+    const both = v.close !== null && v.close > 0 && v.touch !== null;
+    x.font = TITLE(R * 0.6);
+    x.fillStyle = "#fffaf0";
+    const num = de2(n.seconds), wn = x.measureText(num).width;
+    x.fillText(num, cx - R * 0.06, cy - R * (both ? 0.16 : 0.06));
+    x.font = TEXT(R * 0.17, 600);
+    x.textAlign = "left";
+    x.fillText("s", cx - R * 0.06 + wn / 2 + 3, cy + R * (both ? 0.02 : 0.12));
+    x.textAlign = "center";
+    x.font = TEXT(clamp(R * 0.15, 12, 19), 600);
+    x.fillStyle = n.tone;
+    x.fillText(R < 80 ? n.label.replace(/^bis (zum )?/, "") : n.label, cx, cy + R * (both ? 0.24 : 0.36));
+    if (both) {
+      x.font = TEXT(clamp(R * 0.13, 12, 17));
+      x.fillStyle = TONE.ball;
+      x.fillText(`Aufprall ${de2(v.touch)} s`, cx, cy + R * 0.46);
+    }
+  }
+
+  // src/panels.ts
+  var FELT = { ink: "#f7f0df", soft: "#cfe0d5", line: "rgba(247,240,223,.2)", call: "#8fe3b4", ball: "#ffd65a" };
+  var FILL = { red: "#b0182a", black: "#201c18", green: "#0f6b46" };
+  var FONT = (size2, weight = 500) => `${weight} ${size2}px Barlow,"Segoe UI",sans-serif`;
   var TOO_SLOW = 0.47;
   var Curve = class {
     constructor(canvas) {
@@ -3400,7 +3726,7 @@ html:not([data-web]) .web{display:none}
       const s = sheet(this.canvas);
       if (!s) return;
       const { x, wide, tall } = s, cell2 = wide / POCKETS, two2 = cell2 < 17, row = two2 ? 34 : 24, base2 = tall - row - 4, X = (i) => mod(i - this.mid + POCKETS / 2, POCKETS) * cell2, near3 = (i, m) => m !== null && Math.abs(mod(i - m + POCKETS / 2, POCKETS) - POCKETS / 2) <= REACH;
-      const H = (v) => v / this.top * (base2 - 22);
+      const H2 = (v) => v / this.top * (base2 - 22);
       if (centre !== null) {
         const a = X(centre) - (REACH + 0.5) * cell2;
         x.fillStyle = "rgba(143,227,180,.14)";
@@ -3409,7 +3735,7 @@ html:not([data-web]) .web{display:none}
       for (let i = 0; i < POCKETS; i++) {
         const c = X(i), v = this.shown[i], hot = near3(i, centre), won = result === i;
         x.fillStyle = won ? "#ffffff" : hot ? FELT.call : "rgba(247,240,223,.72)";
-        const t = Math.max(1.5, H(v));
+        const t = Math.max(1.5, H2(v));
         for (const at2 of [c, c - wide]) if (at2 > -cell2 && at2 < wide + cell2) {
           x.fillRect(at2 - cell2 / 2 + 0.75, base2 - t, cell2 - 1.5, t);
           x.fillStyle = FILL[colourOf(EUROPEAN[i])];
@@ -3438,7 +3764,7 @@ html:not([data-web]) .web{display:none}
           x.stroke();
         }
       }
-      const luck = base2 - H(1 / POCKETS);
+      const luck = base2 - H2(1 / POCKETS);
       x.strokeStyle = "rgba(247,240,223,.8)";
       x.lineWidth = 1.2;
       x.setLineDash([3, 4]);
@@ -3459,6 +3785,381 @@ html:not([data-web]) .web{display:none}
       }
     }
   };
+
+  // src/cockpit.ts
+  var text = (e2, s) => {
+    if (e2.textContent !== s) e2.textContent = s;
+  };
+  var make = (tag, name) => {
+    const e2 = document.createElement(tag);
+    e2.className = name;
+    return e2;
+  };
+  var native = () => document.fullscreenElement ?? document.webkitFullscreenElement ?? null;
+  var store = { get: (k) => {
+    try {
+      return localStorage.getItem("roulette." + k);
+    } catch {
+      return null;
+    }
+  }, set: (k, v) => {
+    try {
+      localStorage.setItem("roulette." + k, v);
+    } catch {
+    }
+  } };
+  var ICON = { out: "M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5", turn: "M8 3.5h8v17H8zM3.5 9.5a9 9 0 0 1 1.6-3M20.5 14.5a9 9 0 0 1-1.6 3" };
+  var Cockpit = class {
+    /** `box` goes to full screen; it holds one element `.rig`, and that holds the picture `stage`. `ratio`: how wide the picture may be for its height. */
+    constructor(box, stage, ratio, idle, changed, small2 = false, strip = false) {
+      this.box = box;
+      this.stage = stage;
+      this.ratio = ratio;
+      this.idle = idle;
+      this.changed = changed;
+      this.small = small2;
+      this.strip = strip;
+      __publicField(this, "on", false);
+      /** The view is laid on its side because the phone stands upright. */
+      __publicField(this, "turned", false);
+      __publicField(this, "rig");
+      __publicField(this, "real", false);
+      __publicField(this, "wish", store.get("quer") !== "0");
+      __publicField(this, "shown", "");
+      __publicField(this, "chips", "");
+      __publicField(this, "late", 0);
+      __publicField(this, "bar", make("div", "cbar"));
+      __publicField(this, "title", make("p", "cname"));
+      __publicField(this, "turn", make("button", "ckey"));
+      __publicField(this, "exit", make("button", "ckey"));
+      __publicField(this, "band", make("canvas", "cband"));
+      __publicField(this, "dial", make("canvas", "cdial"));
+      __publicField(this, "plate", make("div", "cplate"));
+      __publicField(this, "ptitle", make("p", ""));
+      __publicField(this, "nums", make("div", "cnums"));
+      __publicField(this, "say", make("div", "csay"));
+      __publicField(this, "head", make("p", "chead"));
+      __publicField(this, "line", make("p", "cline"));
+      __publicField(this, "fan", make("canvas", "cfan"));
+      __publicField(this, "note", make("p", "cnote"));
+      __publicField(this, "flash", make("div", "cflash"));
+      __publicField(this, "hint", make("p", "chint"));
+      /** Room for the drawn wheel, beside the film on large screens. */
+      __publicField(this, "mini", make("canvas", "cmini"));
+      __publicField(this, "few", []);
+      __publicField(this, "bars", new Bars(this.fan));
+      __publicField(this, "last", 0);
+      this.rig = box.querySelector(".rig");
+      const key = (b, name, d) => {
+        b.type = "button";
+        b.setAttribute("aria-label", name);
+        b.title = name;
+        b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+      };
+      key(this.turn, "Drehen", ICON.turn);
+      key(this.exit, "Vollbild beenden", ICON.out);
+      this.turn.onclick = () => {
+        this.wish = !this.wish;
+        store.set("quer", this.wish ? "1" : "0");
+        this.hold();
+        this.fit();
+      };
+      this.exit.onclick = () => this.leave();
+      this.bar.append(this.title, this.turn, this.exit);
+      this.plate.append(this.ptitle, this.nums);
+      this.say.append(this.head, this.line);
+      this.hint.setAttribute("role", "status");
+      this.flash.setAttribute("aria-hidden", "true");
+      this.band.setAttribute("role", "img");
+      this.band.setAttribute("aria-label", "Zeitband: Ansage, Setzschluss und erwarteter Aufprall laufen auf jetzt zu");
+      this.dial.setAttribute("role", "img");
+      this.dial.setAttribute("aria-label", "Uhr bis zum Setzschluss und bis zum Aufprall");
+      this.fan.setAttribute("role", "img");
+      this.fan.setAttribute("aria-label", "Chance jeder Zahl");
+      this.rig.append(this.band, this.bar, this.dial, this.plate, this.say, this.fan, this.mini, this.note, this.flash, this.hint);
+      for (const e2 of ["fullscreenchange", "webkitfullscreenchange"]) document.addEventListener(e2, () => {
+        if (this.on && this.real && !native()) this.leave();
+        else if (native() === this.box) {
+          this.real = true;
+          this.fit();
+        }
+      });
+      addEventListener("resize", () => {
+        if (this.on) this.fit();
+      });
+      addEventListener("orientationchange", () => setTimeout(() => {
+        if (this.on) this.fit();
+      }, 250));
+      addEventListener("keydown", (e2) => {
+        if (this.on && e2.key === "Escape" && !this.real) this.leave();
+      });
+    }
+    /** Full screen. The view changes at once; where the browser can, its own bars disappear as well. */
+    enter() {
+      if (this.on) return;
+      this.on = true;
+      this.real = false;
+      this.shown = "";
+      this.box.classList.add("full");
+      document.documentElement.classList.add("fulls");
+      this.fit();
+      const b = this.box, ask = b.requestFullscreen ? b.requestFullscreen({ navigationUI: "hide" }) : (b.webkitRequestFullscreen?.(), null);
+      void Promise.resolve(ask).then(() => this.hold()).catch(() => {
+      });
+      const alone = matchMedia("(display-mode:standalone)").matches || navigator.standalone === true, phone = /iPhone|iPod/.test(navigator.userAgent), say = [this.turned ? "Handy quer halten." : "", phone && !alone && document.documentElement.dataset.web !== void 0 ? "Ganz ohne Leisten: in Safari auf Teilen, dann \u201EZum Home-Bildschirm\u201C." : ""].filter(Boolean).join(" ");
+      text(this.hint, say);
+      clearTimeout(this.late);
+      this.late = window.setTimeout(() => text(this.hint, ""), 5200);
+      this.exit.focus({ preventScroll: true });
+    }
+    leave() {
+      if (!this.on) return;
+      this.on = false;
+      if (native()) {
+        if (document.exitFullscreen) void document.exitFullscreen().catch(() => void 0);
+        else document.webkitExitFullscreen?.();
+      }
+      this.real = false;
+      try {
+        screen.orientation?.unlock?.();
+      } catch {
+      }
+      this.box.classList.remove("full");
+      document.documentElement.classList.remove("fulls");
+      this.turned = false;
+      delete this.rig.dataset.turn;
+      for (const e2 of [this.rig, this.stage, this.band, this.bar, this.dial, this.plate, this.say, this.fan, this.mini, this.note, this.flash, this.hint]) e2.removeAttribute("style");
+      this.changed();
+    }
+    /** Phones that allow it keep the screen on its side, or upright, while the view is open. */
+    hold() {
+      const o = screen.orientation;
+      if (!this.on || !native() || Math.min(innerWidth, innerHeight) > 600) return;
+      try {
+        void o?.lock?.(this.wish ? "landscape" : "portrait").catch(() => void 0);
+      } catch {
+      }
+    }
+    /** Gives every part its place. The picture takes all the room it can, nothing lies on top of it. */
+    fit() {
+      const w0 = innerWidth, h0 = innerHeight, phone = Math.min(w0, h0) <= 600, turn = phone && this.wish && h0 > w0;
+      this.turned = turn;
+      this.rig.dataset.turn = String(turn);
+      this.turn.hidden = !phone;
+      const W2 = turn ? h0 : w0, H2 = turn ? w0 : h0, env = getComputedStyle(this.box), side = (n) => parseFloat(env.getPropertyValue(`padding-${n}`)) || 0, [t, r, b, l] = turn ? [side("right"), side("bottom"), side("left"), side("top")] : [side("top"), side("right"), side("bottom"), side("left")];
+      Object.assign(this.rig.style, { width: `${W2}px`, height: `${H2}px`, transform: turn ? `translateX(${w0}px) rotate(90deg)` : "none" });
+      const put = (e2, v) => {
+        e2.style.display = v ? "" : "none";
+        if (v) Object.assign(e2.style, { left: `${Math.round(v[0])}px`, top: `${Math.round(v[1])}px`, width: `${Math.round(v[2])}px`, height: `${Math.round(v[3])}px` });
+      };
+      const w = W2 - l - r, h = H2 - t - b, [lo, hi] = this.ratio, gap = Math.max(10, Math.min(24, w * 0.016));
+      let film2;
+      this.rig.dataset.form = w > h ? "quer" : "hoch";
+      this.rig.dataset.size = Math.min(w, h) < 520 ? "klein" : "gross";
+      if (w > h) {
+        const least = Math.max(150, Math.min(380, w * 0.2));
+        let high = this.strip && h > 520 ? h - 128 : h, wide = Math.min(high * hi, w - least);
+        if (wide < high * lo) {
+          high = Math.min(h - (h > 620 ? 104 : 62), wide / lo);
+          wide = Math.min(high * hi, w - least);
+        }
+        film2 = [l, t, wide, high];
+        const x = l + wide + gap, col = w - wide - gap * (r > gap ? 1 : 2), strip = h - high, d = Math.min(col, h * 0.42), chips = Math.max(26, Math.min(46, col / 7 * 1.25)), y0 = t + gap * 0.7, y1 = y0 + 42 + gap * 0.5, y2 = y1 + d + gap * 0.7, y3 = y2 + chips + 26 + gap * 0.7, foot = h < 520 ? 50 : 64;
+        put(this.bar, [x, y0, col, 42]);
+        put(this.dial, [x, y1, col, d]);
+        put(this.plate, [x, y2, col, chips + 26]);
+        const free = t + h - foot - gap - y3, wheel2 = this.small ? Math.min(col, free - 150) : 0;
+        put(this.mini, wheel2 > 150 ? [x + (col - wheel2) / 2, t + h - foot - gap - wheel2, wheel2, wheel2] : null);
+        put(this.say, [x, y3, col, Math.max(20, wheel2 > 150 ? free - wheel2 - 8 : free)]);
+        put(this.note, [x, t + h - foot - gap * 0.4, col, foot]);
+        if (strip < 58) {
+          put(this.band, null);
+          put(this.fan, null);
+        } else if (strip < 100) {
+          put(this.band, [l, t + high + 4, wide, strip - 6]);
+          put(this.fan, null);
+        } else {
+          const half = (wide - gap * 3) / 2, y = t + high + gap * 0.6, tall = strip - gap * 1.2;
+          put(this.band, [l + gap, y + Math.max(0, tall - 110) / 2, half, Math.min(110, tall)]);
+          put(this.fan, [l + gap * 2 + half, y, half, tall]);
+        }
+      } else {
+        const high = Math.min(w / lo, h * 0.46), wide = Math.min(w, high * hi), y0 = t + 50, y1 = y0 + high + 4, rest = t + h - y1 - 58, d = Math.min(w * 0.46, rest * 0.46), y2 = y1 + 62 + 10, x = l + gap + d + gap, col = w - d - gap * 3, y3 = y2 + d + 14, foot = 40;
+        put(this.mini, null);
+        film2 = [l + (w - wide) / 2, y0, wide, high];
+        put(this.bar, [l + gap, t + 4, w - gap * 2, 42]);
+        put(this.band, [l, y1, w, 62]);
+        put(this.dial, [l + gap, y2, d, d]);
+        const chips = Math.max(26, Math.min(48, col / 7 * 1.25));
+        put(this.plate, [x, y2, col, chips + 26]);
+        put(this.say, [x, y2 + chips + 34, col, Math.max(20, d - chips - 34)]);
+        put(this.fan, [l + gap, y3, w - gap * 2, Math.max(60, t + h - foot - 10 - y3)]);
+        put(this.note, [l + gap, t + h - foot - 4, w - gap * 2, foot]);
+      }
+      put(this.stage, film2);
+      this.stage.style.setProperty("--least", `${Math.floor(Math.min(film2[2], film2[3]))}px`);
+      put(this.flash, [film2[0], film2[1] + film2[3] * 0.05, film2[2], film2[3] * 0.4]);
+      put(this.hint, [film2[0], film2[1] + film2[3] - 62, film2[2], 40]);
+      this.changed();
+    }
+    draw(v) {
+      const now3 = performance.now(), ms = Math.min(200, now3 - this.last), jump = now3 - this.last > 600;
+      this.last = now3;
+      const since = v.times.real === null ? null : (v.times.rest ?? 0) - v.times.real;
+      if (since === null) this.few = [];
+      else if (v.few) this.few = v.few;
+      else {
+        if (this.few.length && since < this.few[this.few.length - 1][0]) this.few = [];
+        this.few.push([since, v.field.left]);
+      }
+      if (since !== null && this.on && this.fan.style.display !== "none") drawFunnel(this.band, v.times, v.field, this.few);
+      else if (v.times.real !== null) drawFew(this.band, v.times, v.field, v.seq, v.best);
+      else drawBand(this.band, v.times, this.idle);
+      if (!this.on) return;
+      drawDial(this.dial, v.times, v.field);
+      this.bars.glide(v.odds, v.centre, ms, jump);
+      this.bars.draw(v.odds, v.centre, v.mine, v.result);
+      text(this.title, v.name);
+      text(this.ptitle, v.title);
+      text(this.head, v.head);
+      text(this.line, v.line);
+      text(this.note, v.note);
+      const key = v.numbers.join();
+      if (key !== this.chips) {
+        this.chips = key;
+        this.nums.replaceChildren(...v.numbers.map((n) => {
+          const e2 = make("span", "n " + colourOf(n));
+          e2.textContent = n;
+          return e2;
+        }));
+      }
+      this.plate.dataset.empty = String(!v.numbers.length);
+      const f2 = v.flash, id = f2?.key ?? "";
+      if (id !== this.shown) {
+        this.shown = id;
+        this.flash.replaceChildren();
+        if (f2) {
+          const e2 = make("div", "cmoment"), b = make("b", ""), s = make("span", "");
+          e2.dataset.kind = f2.kind;
+          b.textContent = f2.big;
+          s.textContent = f2.small;
+          e2.append(b, s);
+          this.flash.append(e2);
+        }
+      }
+    }
+  };
+
+  // src/beams.ts
+  function pillars(x, place3, o) {
+    const h0 = o.ground(o.r), all2 = o.p.map((v, i) => {
+      const a = o.zero + i * o.step, k = Math.min(1, v / o.top), foot = place3(o.r, a, h0), beside = place3(o.r, a + 0.3 * o.step, h0), inward = place3(o.r * (1 - 0.3 * o.step), a, h0);
+      return { i, k, a, foot, head: place3(o.r, a, h0 + 0.012 + o.tall * k), half: Math.max(Math.hypot(beside.x - foot.x, beside.y - foot.y), Math.hypot(inward.x - foot.x, inward.y - foot.y)) };
+    }).filter((b) => o.open(b.a) && b.k > 0.02).sort((a, b) => a.foot.y - b.foot.y);
+    x.save();
+    for (const { i, k, foot, head, half: w } of all2) {
+      const won = o.won === i, own = o.called.includes(i), rgb = won ? "255,250,235" : own ? "120,240,178" : "255,205,104", s = (won ? 1 : own ? 0.8 : 0.5) * (0.45 + 0.55 * k), flat = w * 0.45, body = () => {
+        x.beginPath();
+        x.moveTo(foot.x - w, foot.y);
+        x.lineTo(head.x - w, head.y);
+        x.ellipse(head.x, head.y, w, flat, 0, Math.PI, TAU);
+        x.lineTo(foot.x + w, foot.y);
+        x.ellipse(foot.x, foot.y, w, flat, 0, 0, Math.PI);
+        x.closePath();
+      };
+      x.globalCompositeOperation = "source-over";
+      body();
+      x.fillStyle = `rgba(4,20,14,${0.3 * s})`;
+      x.fill();
+      x.globalCompositeOperation = "lighter";
+      const across = x.createLinearGradient(foot.x - w, 0, foot.x + w, 0);
+      across.addColorStop(0, `rgba(${rgb},${0.55 * s})`);
+      across.addColorStop(0.35, `rgba(${rgb},${0.22 * s})`);
+      across.addColorStop(0.75, `rgba(${rgb},${0.3 * s})`);
+      across.addColorStop(1, `rgba(${rgb},${0.6 * s})`);
+      x.fillStyle = across;
+      x.fill();
+      const up = x.createLinearGradient(0, foot.y, 0, Math.min(head.y, foot.y - 1));
+      up.addColorStop(0, `rgba(${rgb},${0.5 * s})`);
+      up.addColorStop(1, `rgba(${rgb},0)`);
+      x.fillStyle = up;
+      x.fill();
+      x.beginPath();
+      x.ellipse(head.x, head.y, w, flat, 0, 0, TAU);
+      x.fillStyle = `rgba(${rgb},${0.75 * s})`;
+      x.fill();
+      x.strokeStyle = `rgba(${rgb},${Math.min(1, 1.1 * s)})`;
+      x.lineWidth = 1.4;
+      x.stroke();
+    }
+    x.restore();
+  }
+  function beacons(x, at2, angles, share, open) {
+    x.save();
+    x.globalCompositeOperation = "lighter";
+    angles.forEach((a, i) => {
+      const s = share[i];
+      if (s < 0.03 || !open(a)) return;
+      const p = at2(a), r = 26 + 34 * s, g = x.createRadialGradient(p.x, p.y, 2, p.x, p.y, r);
+      g.addColorStop(0, `rgba(255,232,170,${0.15 + 0.7 * s})`);
+      g.addColorStop(0.35, `rgba(255,196,80,${0.1 + 0.4 * s})`);
+      g.addColorStop(1, "rgba(255,180,60,0)");
+      x.fillStyle = g;
+      x.beginPath();
+      x.arc(p.x, p.y, r, 0, TAU);
+      x.fill();
+    });
+    x.restore();
+  }
+  function ahead(x, at2, from2, way, width, seconds = 1) {
+    x.save();
+    x.lineCap = "round";
+    const n = 26;
+    let p = at2(from2 + way(0.05));
+    for (let i = 1; i <= n; i++) {
+      const q = at2(from2 + way(0.05 + (seconds - 0.05) * i / n));
+      x.beginPath();
+      x.moveTo(p.x, p.y);
+      x.lineTo(q.x, q.y);
+      x.strokeStyle = `rgba(190,240,255,${(0.75 * (1 - i / (n + 6))).toFixed(3)})`;
+      x.lineWidth = width * (1 - 0.55 * i / n);
+      x.stroke();
+      p = q;
+    }
+    x.beginPath();
+    x.arc(p.x, p.y, 13, 0, TAU);
+    x.setLineDash([5, 5]);
+    x.strokeStyle = "rgba(190,240,255,.95)";
+    x.lineWidth = width * 0.7;
+    x.stroke();
+    x.restore();
+    return p;
+  }
+  function shock(x, at2, age, flat = 0.62) {
+    if (age < 0 || age > 0.75) return;
+    x.save();
+    x.globalCompositeOperation = "lighter";
+    for (const lag of [0, 0.09, 0.18]) {
+      const t = (age - lag) / 0.55;
+      if (t <= 0 || t >= 1) continue;
+      x.beginPath();
+      x.ellipse(at2.x, at2.y, 24 + 210 * t ** 0.7, (24 + 210 * t ** 0.7) * flat, 0, 0, TAU);
+      x.strokeStyle = `rgba(255,222,130,${(0.85 * (1 - t) ** 1.6).toFixed(3)})`;
+      x.lineWidth = 7 * (1 - t) + 1;
+      x.stroke();
+    }
+    const f2 = Math.max(0, 1 - age / 0.16);
+    if (f2 > 0) {
+      const g = x.createRadialGradient(at2.x, at2.y, 1, at2.x, at2.y, 120);
+      g.addColorStop(0, `rgba(255,250,230,${0.95 * f2})`);
+      g.addColorStop(1, "rgba(255,200,90,0)");
+      x.fillStyle = g;
+      x.beginPath();
+      x.arc(at2.x, at2.y, 120, 0, TAU);
+      x.fill();
+    }
+    x.restore();
+  }
 
   // src/way.ts
   function drawWay(c, p, width, rgb = "255,214,90") {
@@ -4021,14 +4722,16 @@ html:not([data-web]) .web{display:none}
 
   // src/replay.ts
   var W = 1056;
+  var H = 664;
   var N4 = EUROPEAN.length;
   var REACH2 = 3;
   var CALLS = 356;
   var IN = 67;
   var LUCK = 67;
+  var RING2 = 3;
   var PAUSE = 7e3;
   var $ = (id) => document.getElementById(id);
-  var text = (e2, s) => {
+  var text2 = (e2, s) => {
     if (e2.textContent !== s) e2.textContent = s;
   };
   var pockets = fields;
@@ -4088,6 +4791,14 @@ html:not([data-web]) .web{display:none}
       __publicField(this, "chance", odds(HITS[0], 0));
       __publicField(this, "chanceAt", -1);
       __publicField(this, "jumped", true);
+      /** Band of time below the film, and the view in full screen. */
+      __publicField(this, "cockpit", new Cockpit($("filmbox"), document.querySelector("#filmbox .pane"), [1.59, 1.78], "", () => {
+        this.stale = this.jumped = true;
+      }, true));
+      __publicField(this, "mini", new WheelView(this.cockpit.mini, "european"));
+      __publicField(this, "few", /* @__PURE__ */ new Map());
+      /** The film moves in a little while the ball falls: how much, and on which place. */
+      __publicField(this, "zoom", { k: 1, x: W / 2, y: H / 2 });
       /** Rounds seen to the end: only then their number is told. */
       __publicField(this, "known", /* @__PURE__ */ new Set());
       /** Number picked before betting closed, a number looked at later, and how the picks went. */
@@ -4148,12 +4859,12 @@ html:not([data-web]) .web{display:none}
         return b;
       }));
       if ("requestVideoFrameCallback" in film2) {
-        const next = () => film2.requestVideoFrameCallback((now3, m) => {
+        const next2 = () => film2.requestVideoFrameCallback((now3, m) => {
           this.heard = now3;
           this.arrive(Math.round(m.mediaTime * RATE3), now3);
-          next();
+          next2();
         });
-        next();
+        next2();
       }
       film2.onseeked = () => {
         const to = this.want;
@@ -4193,6 +4904,21 @@ html:not([data-web]) .web{display:none}
         if (was) this.play(true);
         was = false;
       };
+      $("full").onclick = () => {
+        this.auto = 0;
+        this.cockpit.enter();
+        if (!this.playing && !this.ended && this.shown < 3) this.play(true);
+      };
+      addEventListener("keydown", (e2) => {
+        if (!this.on || e2.ctrlKey || e2.metaKey || e2.altKey || e2.target.closest?.("input,select,textarea")) return;
+        if (e2.key === "f") {
+          if (this.cockpit.on) this.cockpit.leave();
+          else this.cockpit.enter();
+        } else if (e2.key === " " && this.cockpit.on) {
+          e2.preventDefault();
+          this.toggle();
+        }
+      });
       $("tracks").onclick = () => {
         this.lines = !this.lines;
         $("tracks").setAttribute("aria-pressed", String(this.lines));
@@ -4228,24 +4954,26 @@ html:not([data-web]) .web{display:none}
         this.stale = true;
       });
       void document.fonts?.load('600 30px "Barlow Condensed"').then(() => {
-        this.wheel.setLayout("american");
-        this.wheel.setLayout("european");
+        for (const v of [this.wheel, this.mini]) {
+          v.setLayout("american");
+          v.setLayout("european");
+        }
         this.stale = true;
       });
-      text($("rate"), `Ausgesuchte Treffer. Insgesamt lagen ${IN} von ${CALLS} Ansagen im Zentrum, Zufall tr\xE4fe etwa ${LUCK}.`);
+      text2($("rate"), `Ausgesuchte Treffer. Insgesamt lagen ${IN} von ${CALLS} Ansagen im Zentrum, Zufall tr\xE4fe etwa ${LUCK}.`);
     }
     /** Moving a finger or the mouse sideways goes to other pictures, a short touch does something else. Up and down still scrolls the page. */
     drag(e2, to, touch) {
       let d = null;
-      const place3 = (v) => v.clientX - e2.getBoundingClientRect().left;
+      const over3 = (v) => this.cockpit.turned ? v.clientY : v.clientX, along2 = (v) => this.cockpit.turned ? v.clientX : v.clientY, place3 = (v) => over3(v) - (this.cockpit.turned ? e2.getBoundingClientRect().top : e2.getBoundingClientRect().left);
       e2.addEventListener("pointerdown", (v) => {
         if (v.target.closest("button")) return;
-        d = { x: v.clientX, f: this.shown, id: v.pointerId, moved: false, was: this.playing };
+        d = { x: over3(v), y: along2(v), f: this.shown, id: v.pointerId, moved: false, was: this.playing };
       });
       e2.addEventListener("pointermove", (v) => {
         if (!d || v.pointerId !== d.id) return;
         if (!d.moved) {
-          if (Math.abs(v.clientX - d.x) < 8) return;
+          if (Math.abs(over3(v) - d.x) < 8) return;
           d.moved = true;
           try {
             e2.setPointerCapture(v.pointerId);
@@ -4253,14 +4981,15 @@ html:not([data-web]) .web{display:none}
           }
           this.play(false);
         }
-        this.seek(to(v.clientX - d.x, d.f, place3(v)));
+        this.seek(to(over3(v) - d.x, d.f, place3(v)));
       });
       e2.addEventListener("pointerup", (v) => {
         if (!d || v.pointerId !== d.id) return;
-        const { moved, was } = d;
+        const { moved, was, y } = d;
         d = null;
-        if (!moved) touch(place3(v));
-        else if (was) this.play(true);
+        if (!moved) {
+          if (Math.abs(along2(v) - y) < 12) touch(place3(v));
+        } else if (was) this.play(true);
       });
       e2.addEventListener("pointercancel", () => {
         d = null;
@@ -4276,6 +5005,7 @@ html:not([data-web]) .web{display:none}
     close() {
       this.on = false;
       this.play(false);
+      this.cockpit.leave();
     }
     /** Shows one round, from the throw on. */
     async pick(h, play) {
@@ -4316,7 +5046,7 @@ html:not([data-web]) .web{display:none}
         this.real = true;
         this.loaded = h.name;
         this.want = null;
-        text($("filmnote"), "");
+        text2($("filmnote"), "");
         this.seek(at2);
         if (this.on) this.play(play);
       };
@@ -4338,7 +5068,7 @@ html:not([data-web]) .web{display:none}
           if (done) break;
           parts.push(value);
           got += value.length;
-          if (id === this.job) text($("filmnote"), `Film l\xE4dt, ${de(got / 1e6)} von ${de(h.size / 1e6)} MB`);
+          if (id === this.job) text2($("filmnote"), `Film l\xE4dt, ${de(got / 1e6)} von ${de(h.size / 1e6)} MB`);
         }
         const url = URL.createObjectURL(new Blob(parts, { type: "video/mp4" }));
         this.films.set(h.name, url);
@@ -4352,7 +5082,7 @@ html:not([data-web]) .web{display:none}
       this.real = false;
       this.loaded = this.hit.name;
       this.film.removeAttribute("src");
-      text($("filmnote"), "web" in document.documentElement.dataset ? "Ohne Netz fehlt diese Aufnahme. Kessel und Analyse laufen aus den Messwerten weiter." : "Der Film fehlt, er liegt im Ordner \u201Eclips\u201C neben dieser Datei. Kessel und Analyse laufen aus den Messwerten weiter.");
+      text2($("filmnote"), "web" in document.documentElement.dataset ? "Ohne Netz fehlt diese Aufnahme. Kessel und Analyse laufen aus den Messwerten weiter." : "Der Film fehlt, er liegt im Ordner \u201Eclips\u201C neben dieser Datei. Kessel und Analyse laufen aus den Messwerten weiter.");
       this.set(0);
       if (this.on) this.play(!matchMedia("(prefers-reduced-motion: reduce)").matches);
     }
@@ -4403,7 +5133,7 @@ html:not([data-web]) .web{display:none}
       go.setAttribute("aria-label", this.ended ? "Noch einmal" : this.playing ? "Anhalten" : "Abspielen");
       $("done").hidden = !this.ended;
       this.waits();
-      text($("another"), "N\xE4chste Runde" + (this.auto ? ` in ${Math.max(1, Math.ceil((this.auto - performance.now()) / 1e3))}` : ""));
+      text2($("another"), "N\xE4chste Runde" + (this.auto ? ` in ${Math.max(1, Math.ceil((this.auto - performance.now()) / 1e3))}` : ""));
     }
     /** A round that waits at its beginning shows a large sign to start it. */
     waits() {
@@ -4507,15 +5237,67 @@ html:not([data-web]) .web{display:none}
         mine: this.bet ?? this.peek,
         exact: { way: this.way(at2), touch: away ? { angle: rad(between2(h.a, h.ev.touch)), radius: between2(h.r, h.ev.touch) / 1e3, age: (at2 - h.ev.touch) / RATE3, pocket: EUROPEAN.indexOf(h.under) } : null }
       };
-      if (size2) {
-        this.wheel.fit(size2, Math.min(2, devicePixelRatio || 1));
-        this.wheel.draw(scene2);
+      const [wheel2, room] = this.cockpit.on ? [this.mini, this.cockpit.mini.clientWidth] : [this.wheel, size2];
+      if (room) {
+        wheel2.fit(room, Math.min(2, devicePixelRatio || 1));
+        wheel2.draw(scene2);
       }
+      this.move(at2);
       this.trace(this.shown);
       this.unroll(at2);
       this.curve.draw(h, at2, this.looks);
       this.bars.draw(this.odds(this.shown), at2 >= h.ev.call ? EUROPEAN.indexOf(h.centre) : null, this.bet ?? this.peek, at2 >= h.ev.rest ? EUROPEAN.indexOf(h.result) : null);
       this.tell(this.shown);
+      this.cockpit.draw(this.scene(this.shown));
+    }
+    /** The moments of this round as seen from picture f. The end of betting and the call are told only once they are known. */
+    times(f2) {
+      const { hit: h } = this, { ev } = h, s = (q) => (q - f2) / RATE3, look2 = [...this.looks].reverse().find((l) => l.f <= Math.min(f2, ev.touch)), called = f2 >= ev.call, away = f2 >= Math.ceil(ev.touch), told = ev.call + h.expected * RATE3;
+      if (f2 < ev.throw) return NOTHING;
+      const touch = away ? null : called ? Math.max(0, s(told)) : look2 ? Math.max(0, s(look2.touch)) : null;
+      return { call: called ? s(ev.call) : null, close: f2 >= ev.close - RING2 * RATE3 ? s(ev.close) : null, touch, early: look2 && touch !== null ? touch - (look2.touch - look2.early) / RATE3 : null, late: look2 && touch !== null ? touch + (look2.late - look2.touch) / RATE3 : null, real: away ? s(ev.touch) : null, rest: f2 >= ev.rest ? s(ev.rest) : null, deflector: away || called ? h.raute : look2?.deflector ?? null, laps: h.laps.filter(([e2]) => e2 <= f2 && e2 < ev.leave).map(([e2]) => s(e2)) };
+    }
+    /** Everything the band and the view in full screen show at picture f. */
+    scene(f2) {
+      const { hit: h } = this, { ev } = h, o = this.odds(f2), over3 = f2 >= ev.rest, closing = o.stage === "closing", best = o.best, called = f2 >= ev.call ? this.called : [], late = h.real - h.expected, [head, line2] = now(h, f2, this.looks, o);
+      const seven = closing && best !== null ? Array.from({ length: 2 * REACH2 + 1 }, (_, i) => mod(best - REACH2 + i, N4)) : called, flash = f2 >= ev.call && f2 < ev.call + 30 ? { key: "call", kind: "call", big: `Ansage ${h.centre}`, small: "und 3 Nachbarn auf jeder Seite" } : f2 >= ev.close && f2 < ev.close + 32 ? { key: "close", kind: "close", big: "Setzschluss", small: "Die Ansage steht." } : f2 >= Math.ceil(ev.touch) && f2 < ev.touch + 12 ? { key: "touch", kind: "touch", big: `Aufprall an Raute ${h.raute}`, small: Math.abs(late) < 0.05 ? "genau zur berechneten Zeit" : `${de(Math.abs(late))} s ${late > 0 ? "sp\xE4ter" : "fr\xFCher"} als angesagt` } : over3 ? { key: "rest", kind: "rest", big: `Gefallen ist die ${h.result}`, small: h.off ? `${pockets(h.off)} neben der angesagten ${h.centre}` : "genau die angesagte Zahl" } : null;
+      let few;
+      if (f2 >= Math.ceil(ev.touch)) {
+        few = this.few.get(h);
+        if (!few) {
+          few = [];
+          for (let q = Math.ceil(ev.touch); q <= Math.ceil(ev.rest); q++) few.push([(q - ev.touch) / RATE3, odds(h, q).left]);
+          this.few.set(h, few);
+        }
+        few = few.slice(0, Math.max(1, Math.min(f2, Math.ceil(ev.rest)) - Math.ceil(ev.touch) + 1));
+      }
+      return {
+        few,
+        times: this.times(f2),
+        field: { p: this.bars.values.p, top: this.bars.values.top, left: o.left, called, result: over3 ? h.result : null },
+        seq: EUROPEAN,
+        odds: o,
+        centre: f2 >= ev.call ? EUROPEAN.indexOf(h.centre) : null,
+        best,
+        mine: this.bet ?? this.peek,
+        result: over3 ? EUROPEAN.indexOf(h.result) : null,
+        name: `Runde ${HITS.indexOf(h) + 1}`,
+        title: over3 ? "Angesagt waren" : closing ? "Jetzt am ehesten" : called.length ? "Ansage" : "Ansage folgt",
+        numbers: (over3 ? called : seven).map((p) => EUROPEAN[p]),
+        head,
+        line: line2,
+        note: `Ausgesuchter Treffer. Von allen ${CALLS} Ansagen trafen ${IN}, Zufall tr\xE4fe etwa ${LUCK}.`,
+        flash: flash && { ...flash, key: h.name + flash.key }
+      };
+    }
+    /** In full screen the film moves in on the ball while it falls and jumps, and out again. */
+    move(at2) {
+      const { ev } = this.hit, z = this.zoom, near3 = this.cockpit.on && at2 > ev.leave - 6 && at2 < ev.rest + 14, ball = between2(this.hit.a, Math.min(at2, ev.rest)), view2 = this.view(Math.floor(at2)), g = near3 && ball !== null ? place(view2, between2(this.hit.r, at2) / 1e3, rad(ball), 0.05) : { x: W / 2, y: H / 2 }, k = near3 ? 1.3 : 1, q = this.jumped ? 1 : 0.045;
+      z.k += (k - z.k) * q;
+      z.x += (g.x - z.x) * q;
+      z.y += (g.y - z.y) * q;
+      const s = z.k < 1.002 ? "none" : `translate(${(W / 2 - z.x) * (z.k - 1) * 100 / W}%,${(H / 2 - z.y) * (z.k - 1) * 100 / H}%) scale(${z.k.toFixed(4)})`;
+      for (const e2 of [this.film, this.over]) if (e2.style.transform !== s) e2.style.transform = s;
     }
     /** Lines over the film: numbers that turn with the wheel, the called centre, the ball and its way. */
     trace(f2) {
@@ -4570,6 +5352,10 @@ html:not([data-web]) .web{display:none}
           x.stroke();
         }
       }
+      if (called.length) {
+        const r = view2 === 2 ? 0.93 : 1.12;
+        pillars(x, (a2, b, c2) => place(view2, a2, b, c2), { step, zero: u, ground: ring2, p: this.bars.values.p, top: this.bars.values.top, called, won: f2 >= h.ev.rest ? EUROPEAN.indexOf(h.result) : null, open, tall: 0.62, r });
+      }
       const small2 = Math.max(9, Math.min(15, wide / 56)) * one;
       x.textAlign = "center";
       x.textBaseline = "middle";
@@ -4594,6 +5380,16 @@ html:not([data-web]) .web{display:none}
         }
       }
       const high = CAMERA.ball[view2], at2 = (r, a2) => place(view2, r, a2, table(high, r));
+      const look2 = away ? void 0 : [...this.looks].reverse().find((l) => l.f <= f2), far = (a2) => view2 === 2 || Math.cos(a2 - FAR3[view2]) > 0.3;
+      if (look2) beacons(x, (a2) => at2(1.341, a2), DEFLECTORS.map((d) => d * TAU / 360), look2.shares, far);
+      const spot0 = h.a[f2];
+      if (look2 && spot0 !== null && f2 < h.ev.leave - 4) {
+        const v = coast(look2.speed, (f2 - look2.f) / RATE3), soon = Math.max(0.1, (look2.touch - f2) / RATE3), end = ahead(x, (a2) => at2(h.r[f2] / 1e3, a2), rad(spot0), (s) => h.dir * TAU * coast(v, s / 2) * s, Math.max(4, 2.2 * one), Math.min(1, soon));
+        if (wide > 560 && soon > 1) {
+          x.textAlign = "center";
+          this.label(x, "in 1 s", end.x, end.y - 26, Math.max(13, Math.min(16, wide / 58)) * one, "#c9f1ff");
+        }
+      }
       const goal = DEFLECTORS[h.raute - 1] * TAU / 360;
       if (called.length && !away && (view2 === 2 || Math.cos(goal - FAR3[view2]) > 0.3)) {
         const p = at2(1.341, goal), left = Math.max(0, h.expected - (f2 - h.ev.call) / RATE3), grow = 1 + 0.9 * Math.max(0, 1 - left / 3) * Math.abs(Math.sin(f2 * 0.35)) * 0.4;
@@ -4617,6 +5413,7 @@ html:not([data-web]) .web{display:none}
         x.strokeStyle = "#ffd65a";
         x.lineWidth = Math.max(2.4, 1.6 * one);
         x.stroke();
+        shock(x, p, (this.at - h.ev.touch) / RATE3);
         x.textAlign = "left";
         this.label(x, `Raute ${h.raute}`, p.x + 32, p.y - 20, Math.max(13, Math.min(17, wide / 52)) * one);
       }
@@ -4752,34 +5549,34 @@ html:not([data-web]) .web{display:none}
     }
     /** Figures over the film, the time line, what is going on, the record, and which part of the explanation the film has reached. */
     tell(f2) {
-      const { hit: h } = this, { call, close, touch, rest } = h.ev, away = f2 >= Math.ceil(touch), a = h.a[f2], ball = a === null || !away && f2 < h.ev.throw + 4 ? null : away ? h.speed : pace(h, f2), under = away ? h.under : a === null ? null : EUROPEAN[mod(Math.round((a - h.u[f2]) / STEP3), N4)], o = this.odds(f2);
-      text($("hball"), ball === null ? "\u2013" : de(ball, 2));
-      text($("hballl"), away ? "Kugel beim Aufprall" : "Kugel");
-      text($("hwheel"), de(this.speed(h.u, f2, 12) ?? h.wheel, 2));
+      const { hit: h } = this, { call, touch, rest } = h.ev, away = f2 >= Math.ceil(touch), a = h.a[f2], ball = a === null || !away && f2 < h.ev.throw + 4 ? null : away ? h.speed : pace(h, f2), under = away ? h.under : a === null ? null : EUROPEAN[mod(Math.round((a - h.u[f2]) / STEP3), N4)], o = this.odds(f2);
+      text2($("hball"), ball === null ? "\u2013" : de(ball, 2));
+      text2($("hballl"), away ? "Kugel beim Aufprall" : "Kugel");
+      text2($("hwheel"), de(this.speed(h.u, f2, 12) ?? h.wheel, 2));
       const u = $("hunder");
       if (u.dataset.n !== String(under)) {
         u.dataset.n = String(under);
         u.replaceChildren(under === null ? "\u2013" : chip(under));
       }
-      text($("hunderl"), away ? "Fach beim Aufprall" : "unter der Kugel");
+      text2($("hunderl"), away ? "Fach beim Aufprall" : "unter der Kugel");
       this.waits();
-      const [label, value] = f2 < close ? ["Setzschluss in", (close - f2) / RATE3] : !away ? ["Aufprall erwartet in", Math.max(0, h.expected - (f2 - call) / RATE3)] : ["Aufprall kam nach", h.real];
-      text($("htimel"), label);
-      text($("htime"), de(value) + " s");
+      const t = next(this.times(f2));
+      text2($("htimel"), t === null ? "Aufprall" : away ? "Aufprall kam nach" : t.label === "bis Setzschluss" ? "Setzschluss in" : "Aufprall erwartet in");
+      text2($("htime"), t === null ? "\u2013" : `${de(away ? h.real : t.seconds)} s`);
       const pos = $("pos");
       if (document.activeElement !== pos || this.playing) pos.value = String(f2);
       pos.style.setProperty("--p", `${100 * f2 / (h.frames - 1)}%`);
       pos.setAttribute("aria-valuetext", `${de(f2 / RATE3)} Sekunden`);
       const [head, line2] = now(h, f2, this.looks, o);
-      text($("nowt"), head);
-      text($("nows"), line2);
+      text2($("nowt"), head);
+      text2($("nows"), line2);
       $("now").dataset.stage = o.stage;
       const part = f2 < call ? 0 : !away ? 1 : f2 < touch + 4 ? 2 : f2 < rest ? 3 : 4;
       [...$("steps").children].forEach((e2, i) => {
         e2.classList.toggle("now", i === part);
         e2.classList.toggle("later", i > part);
       });
-      text($("fant"), o.stage === "open" ? "Vor der Ansage ist jede Zahl gleich wahrscheinlich." : o.stage === "called" ? `Die sieben Zahlen der Ansage haben zusammen ${de(100 * o.chance, 0)} %, Zufall w\xE4ren 18,9 %. Erst der Aufprall engt es wirklich ein.` : o.stage === "closing" ? `${de((f2 - touch) / RATE3)} s nach dem Aufprall: neun Zehntel der Chance liegen auf ${o.left} Zahlen.` : `Entschieden ist es erst mit der Ruhe, ${de((rest - touch) / RATE3)} s nach dem Aufprall.`);
+      text2($("fant"), o.stage === "open" ? "Vor der Ansage ist jede Zahl gleich wahrscheinlich." : o.stage === "called" ? `Die sieben Zahlen der Ansage haben zusammen ${de(100 * o.chance, 0)} %, Zufall w\xE4ren 18,9 %. Erst der Aufprall engt es wirklich ein.` : o.stage === "closing" ? `${de((f2 - touch) / RATE3)} s nach dem Aufprall: neun Zehntel der Chance liegen auf ${o.left} Zahlen.` : `Entschieden ist es erst mit der Ruhe, ${de((rest - touch) / RATE3)} s nach dem Aufprall.`);
       this.pickline(f2, o);
       const seen2 = this.events.filter((e2) => e2.f <= f2).length;
       if (seen2 !== this.listed) this.record(seen2);
@@ -4791,7 +5588,7 @@ html:not([data-web]) .web{display:none}
         for (let d = -REACH2; d <= REACH2; d++) s += o.p[mod(m + d, N4)];
         return s;
       }, far = (m) => Math.abs(apart2(EUROPEAN.indexOf(h.result), m));
-      text($("mytip"), peek !== null && f2 < h.ev.rest ? `Die ${EUROPEAN[peek]} hat jetzt ${de(100 * o.p[peek])} % Chance, ${pockets(Math.abs(apart2(peek, EUROPEAN.indexOf(h.centre))))} neben der Ansage.` : bet === null ? f2 < h.ev.close ? "Dein Tipp? Tippe im Kessel eine Zahl an, sie z\xE4hlt mit 3 Nachbarn auf jeder Seite." : f2 < h.ev.rest ? "Setzschluss. Tippe eine Zahl an, um ihre Chance zu sehen." : "In der n\xE4chsten Runde kannst du bis zum Setzschluss mittippen." : f2 < h.ev.rest ? `Dein Tipp: ${EUROPEAN[bet]} mit 3 Nachbarn. Chance jetzt ${de(100 * sum(bet), 0)} %.` : `Dein Tipp ${EUROPEAN[bet]} ${far(bet) <= REACH2 ? "liegt im Zentrum" : `lag ${pockets(far(bet))} daneben`}.${score.n ? ` Bisher ${score.in} von ${score.n} getroffen.` : ""}`);
+      text2($("mytip"), peek !== null && f2 < h.ev.rest ? `Die ${EUROPEAN[peek]} hat jetzt ${de(100 * o.p[peek])} % Chance, ${pockets(Math.abs(apart2(peek, EUROPEAN.indexOf(h.centre))))} neben der Ansage.` : bet === null ? f2 < h.ev.close ? "Dein Tipp? Tippe im Kessel eine Zahl an, sie z\xE4hlt mit 3 Nachbarn auf jeder Seite." : f2 < h.ev.rest ? "Setzschluss. Tippe eine Zahl an, um ihre Chance zu sehen." : "In der n\xE4chsten Runde kannst du bis zum Setzschluss mittippen." : f2 < h.ev.rest ? `Dein Tipp: ${EUROPEAN[bet]} mit 3 Nachbarn. Chance jetzt ${de(100 * sum(bet), 0)} %.` : `Dein Tipp ${EUROPEAN[bet]} ${far(bet) <= REACH2 ? "liegt im Zentrum" : `lag ${pockets(far(bet))} daneben`}.${score.n ? ` Bisher ${score.in} von ${score.n} getroffen.` : ""}`);
     }
     /** The record so far, the newest on top. Every line leads back to its moment. */
     record(n) {
@@ -4828,18 +5625,18 @@ html:not([data-web]) .web{display:none}
     describe() {
       const { hit: h } = this, { ev } = h, dist = Math.abs(h.off);
       this.numbers();
-      text($("which"), `Runde ${HITS.indexOf(h) + 1} von ${HITS.length}, ${h.when} Uhr`);
-      text($("source"), `Echte Aufnahme aus der Gratis-Demo, 22. Dezember, ${h.when} Uhr. Sie l\xE4uft hier wie der Live-Stream.`);
-      text($("vlap"), `${de(h.lap, 2)} s`);
-      text($("tlap"), `So lange dauerte der letzte Umlauf vor der Ansage, das sind ${de(1 / h.lap, 2)} Umdrehungen je Sekunde. Der Kessel dreht mit ${de(h.wheel, 2)} dagegen. Je langsamer die Kugel, desto fr\xFCher f\xE4llt sie.`);
+      text2($("which"), `Runde ${HITS.indexOf(h) + 1} von ${HITS.length}, ${h.when} Uhr`);
+      text2($("source"), `Echte Aufnahme aus der Gratis-Demo, 22. Dezember, ${h.when} Uhr. Sie l\xE4uft hier wie der Live-Stream.`);
+      text2($("vlap"), `${de(h.lap, 2)} s`);
+      text2($("tlap"), `So lange dauerte der letzte Umlauf vor der Ansage, das sind ${de(1 / h.lap, 2)} Umdrehungen je Sekunde. Der Kessel dreht mit ${de(h.wheel, 2)} dagegen. Je langsamer die Kugel, desto fr\xFCher f\xE4llt sie.`);
       $("vcall").replaceChildren(...this.called.map((p2) => chip(EUROPEAN[p2])));
-      text($("tcall"), `Die ${h.centre} und 3 Nachbarn auf jeder Seite, ${de((ev.close - ev.call) / RATE3)} s vor Setzschluss. Erwartet war der Aufprall ${de(h.expected)} s nach der Ansage.`);
-      text($("vtouch"), `${de(h.real)} s statt ${de(h.expected)}`);
-      text($("ttouch"), `Die Kugel traf Raute ${h.raute} fast genau dann, wann sie sollte. Der Zeitfehler macht nur rund ${pockets(h.fault)} aus. In der H\xE4lfte aller Runden waren es damals ${h.usual} und mehr.`);
-      text($("vway"), pockets(h.way));
-      text($("tway"), "So weit sprang und rollte sie danach noch. In anderen Runden war dieser Weg irgendwo zwischen 0 und 36 F\xE4chern lang. Dass er hier ins Zentrum f\xFChrte, war Gl\xFCck.");
+      text2($("tcall"), `Die ${h.centre} und 3 Nachbarn auf jeder Seite, ${de((ev.close - ev.call) / RATE3)} s vor Setzschluss. Erwartet war der Aufprall ${de(h.expected)} s nach der Ansage.`);
+      text2($("vtouch"), `${de(h.real)} s statt ${de(h.expected)}`);
+      text2($("ttouch"), `Die Kugel traf Raute ${h.raute} fast genau dann, wann sie sollte. Der Zeitfehler macht nur rund ${pockets(h.fault)} aus. In der H\xE4lfte aller Runden waren es damals ${h.usual} und mehr.`);
+      text2($("vway"), pockets(h.way));
+      text2($("tway"), "So weit sprang und rollte sie danach noch. In anderen Runden war dieser Weg irgendwo zwischen 0 und 36 F\xE4chern lang. Dass er hier ins Zentrum f\xFChrte, war Gl\xFCck.");
       $("vend").replaceChildren(chip(h.result));
-      text($("tend"), dist ? `${pockets(dist)} neben der ${h.centre}, also im Zentrum.` : "Genau die angesagte Zahl.");
+      text2($("tend"), dist ? `${pockets(dist)} neben der ${h.centre}, also im Zentrum.` : "Genau die angesagte Zahl.");
       const p = $("pos");
       p.max = String(h.frames - 1);
       const mark2 = (f2, name, up, side = "") => {
@@ -5401,7 +6198,7 @@ html:not([data-web]) .web{display:none}
      * would show this ellipse is one point of a two-parameter family, which is searched with the colour order.
      */
     find(img, hint) {
-      const { data, width: W2, height: H } = img, starts = [];
+      const { data, width: W2, height: H2 } = img, starts = [];
       if (hint) starts.push(...boosts([hint[0], hint[1], hint[2] * OUTER, hint[3] * OUTER, hint[4] * OUTER]));
       else {
         const red = (x, y) => {
@@ -5409,7 +6206,7 @@ html:not([data-web]) .web{display:none}
           return R > 60 && R > 1.9 * Math.max(data[o + 1], data[o + 2]);
         };
         const xs = [], ys = [];
-        for (let y = 0; y < H; y += 2) for (let x = 0; x < W2; x += 2) if (red(x, y)) {
+        for (let y = 0; y < H2; y += 2) for (let x = 0; x < W2; x += 2) if (red(x, y)) {
           xs.push(x);
           ys.push(y);
         }
@@ -5420,7 +6217,7 @@ html:not([data-web]) .web{display:none}
             const th = i / 240 * TAU, c = Math.cos(th), s = Math.sin(th), dx = A2 * c + B2 * s, dy = B2 * c + C * s;
             for (let k = 1.5, run2 = 0; k > 0.6; k -= 0.01) {
               const x = Math.round(mx + k * dx), y = Math.round(my + k * dy);
-              run2 = x >= 0 && y >= 0 && x < W2 && y < H && red(x, y) ? run2 + 1 : 0;
+              run2 = x >= 0 && y >= 0 && x < W2 && y < H2 && red(x, y) ? run2 + 1 : 0;
               if (run2 === 4) {
                 px.push(mx + (k + 0.03) * dx);
                 py.push(my + (k + 0.03) * dy);
@@ -5432,10 +6229,10 @@ html:not([data-web]) .web{display:none}
           if (fit2) starts.push(...boosts(fit2));
           starts.push(...boosts([mx, my, 1.15 * A2, 1.15 * B2, 1.15 * C]));
         }
-        for (const e3 of cellEllipses(red, W2, H)) starts.push(...boosts([e3[0], e3[1], e3[2] * OUTER, e3[3] * OUTER, e3[4] * OUTER]));
+        for (const e3 of cellEllipses(red, W2, H2)) starts.push(...boosts([e3[0], e3[1], e3[2] * OUTER, e3[3] * OUTER, e3[4] * OUTER]));
         for (const k of [0.24, 0.3, 0.36]) {
-          const r = k * Math.min(W2, H);
-          starts.push([W2 / 2, H / 2, r, 0, r, 0, 0]);
+          const r = k * Math.min(W2, H2);
+          starts.push([W2 / 2, H2 / 2, r, 0, r, 0, 0]);
         }
       }
       const ranked = starts.map((p) => ({ p, q: this.read(img, p).q })).sort((a, b) => b.q - a.q).slice(0, 6);
@@ -5479,9 +6276,9 @@ html:not([data-web]) .web{display:none}
       for (let i = 0; i < 240; i++) {
         const th = i / 240 * TAU, c = Math.cos(th), s = Math.sin(th);
         let far = 0;
-        for (const { data, width: W2, height: H } of shots2) for (let k = 1.32, run2 = 0; k > Math.max(0.9, far); k -= 0.01) {
+        for (const { data, width: W2, height: H2 } of shots2) for (let k = 1.32, run2 = 0; k > Math.max(0.9, far); k -= 0.01) {
           const [u, v] = project(start3, k * c, k * s), x = Math.round(u), y = Math.round(v), o = (y * W2 + x) * 4;
-          run2 = x >= 0 && y >= 0 && x < W2 && y < H && data[o] > 60 && data[o] > 1.9 * Math.max(data[o + 1], data[o + 2]) ? run2 + 1 : 0;
+          run2 = x >= 0 && y >= 0 && x < W2 && y < H2 && data[o] > 60 && data[o] > 1.9 * Math.max(data[o + 1], data[o + 2]) ? run2 + 1 : 0;
           if (run2 === 4) {
             far = k + 0.035;
             break;
@@ -5670,9 +6467,9 @@ html:not([data-web]) .web{display:none}
     const s = Math.sqrt(a * c - b * b), t = Math.sqrt(a + c + 2 * s);
     return [(a + s) / t, b / t, (c + s) / t];
   }
-  function cellEllipses(red, W2, H) {
-    const seen2 = new Uint8Array(W2 * H), cx = [], cy = [], size2 = [], stack = [];
-    for (let i = 0; i < W2 * H; i++) {
+  function cellEllipses(red, W2, H2) {
+    const seen2 = new Uint8Array(W2 * H2), cx = [], cy = [], size2 = [], stack = [];
+    for (let i = 0; i < W2 * H2; i++) {
       if (seen2[i] || !red(i % W2, i / W2 | 0)) continue;
       let n = 0, sx = 0, sy = 0;
       stack.push(i);
@@ -5682,12 +6479,12 @@ html:not([data-web]) .web{display:none}
         n++;
         sx += x;
         sy += y;
-        for (const [u, v] of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]]) if (u >= 0 && v >= 0 && u < W2 && v < H && !seen2[v * W2 + u]) {
+        for (const [u, v] of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]]) if (u >= 0 && v >= 0 && u < W2 && v < H2 && !seen2[v * W2 + u]) {
           seen2[v * W2 + u] = 1;
           if (red(u, v)) stack.push(v * W2 + u);
         }
       }
-      if (n > 8 && n > 6e-5 * W2 * H && n < 9e-3 * W2 * H) {
+      if (n > 8 && n > 6e-5 * W2 * H2 && n < 9e-3 * W2 * H2) {
         cx.push(sx / n);
         cy.push(sy / n);
         size2.push(n);
@@ -5700,19 +6497,19 @@ html:not([data-web]) .web{display:none}
       seed = seed * 16807 % 2147483647;
       return seed % n;
     };
-    const next = cx.map((x, i) => cx.map((u, j) => ({ j, d: Math.hypot(u - x, cy[j] - cy[i]) })).filter((q) => q.j !== i && size2[q.j] < 5 * size2[i] && size2[i] < 5 * size2[q.j]).sort((p, q) => p.d - q.d).slice(0, 7).map((q) => q.j));
+    const next2 = cx.map((x, i) => cx.map((u, j) => ({ j, d: Math.hypot(u - x, cy[j] - cy[i]) })).filter((q) => q.j !== i && size2[q.j] < 5 * size2[i] && size2[i] < 5 * size2[q.j]).sort((p, q) => p.d - q.d).slice(0, 7).map((q) => q.j));
     for (let t = 0; t < 6e3; t++) {
       const id = [rnd(N5)];
       for (let hop = 0; id.length < 5 && hop < 14; hop++) {
         let k = id[id.length - 1];
-        for (let m = 0; m < 1 + t % 3; m++) k = next[k].length ? next[k][rnd(next[k].length)] : k;
+        for (let m = 0; m < 1 + t % 3; m++) k = next2[k].length ? next2[k][rnd(next2[k].length)] : k;
         if (!id.includes(k)) id.push(k);
       }
       if (id.length < 5) continue;
       const e2 = fitEllipse(id.map((i) => cx[i]), id.map((i) => cy[i]), 1);
       if (!e2) continue;
       const [x0, y0, a, b, c] = e2, det = a * c - b * b;
-      if (a > 0.6 * W2 || c > 0.6 * H || c < 0.08 * H || det < 0.2 * a * a || x0 < 0 || y0 < 0 || x0 > W2 || y0 > H) continue;
+      if (a > 0.6 * W2 || c > 0.6 * H2 || c < 0.08 * H2 || det < 0.2 * a * a || x0 < 0 || y0 < 0 || x0 > W2 || y0 > H2) continue;
       const on = [];
       for (let i = 0; i < N5; i++) {
         const u = cx[i] - x0, v = cy[i] - y0;
@@ -16408,15 +17205,15 @@ html:not([data-web]) .web{display:none}
     known2.lessons = [...known2.lessons, live.lesson].slice(-60);
     if (source !== "video") save(KEY.steer, JSON.stringify(short(known2, 7)));
   }
-  var store = "real";
-  var engine = new SpinEngine(memory(store));
+  var store2 = "real";
+  var engine = new SpinEngine(memory(store2));
   var vision = new WheelVision(layout);
   var keep = () => {
-    save(KEY[store], JSON.stringify(engine.memory));
+    save(KEY[store2], JSON.stringify(engine.memory));
     save(KEY.early, JSON.stringify(live.memory));
   };
   function use(s) {
-    store = s;
+    store2 = s;
     known2 = learnt();
     steer = new Steer(known2.know);
     engine = new SpinEngine(memory(s));
@@ -16446,13 +17243,13 @@ html:not([data-web]) .web{display:none}
   var small = document.createElement("canvas");
   var mctx = small.getContext("2d", { willReadFrequently: true });
   function reduced(w, h, most) {
-    const s = Math.min(1, most / w), W2 = Math.round(w * s), H = Math.round(h * s);
-    if (small.width !== W2 || small.height !== H) {
+    const s = Math.min(1, most / w), W2 = Math.round(w * s), H2 = Math.round(h * s);
+    if (small.width !== W2 || small.height !== H2) {
       small.width = W2;
-      small.height = H;
+      small.height = H2;
     }
-    mctx.drawImage(pic, 0, 0, W2, H);
-    return mctx.getImageData(0, 0, W2, H);
+    mctx.drawImage(pic, 0, 0, W2, H2);
+    return mctx.getImageData(0, 0, W2, H2);
   }
   function fitPlace(imgs, w, h) {
     const s = imgs[0].width / w, c = SIDE_REF.cw / SIDE_W;
@@ -16724,6 +17521,7 @@ html:not([data-web]) .web{display:none}
   function mark(s) {
     const hits = document.querySelector("main").dataset.view === "hits";
     for (const [id, on] of [["hits", hits], ["scr", s === "screen"], ["cam", s === "camera"], ["vid", s === "video"], ["sim", s === "sim"]]) $2(id).setAttribute("aria-current", String(on));
+    $2("full2").hidden = s === "none";
     $2("stop").textContent = { none: "Stopp", screen: "Teilen beenden", camera: "Kamera aus", video: "Video beenden", sim: "Simulator aus" }[s];
   }
   var tick = 0;
@@ -16867,13 +17665,13 @@ html:not([data-web]) .web{display:none}
     else status(source === "camera" ? "Suche den Kessel. Bitte ganz zeigen, von oben." : "Der Kessel ist gerade nicht im Bild.");
   }
   function grab(c) {
-    const W2 = Math.round(c.w * c.k), H = Math.round(c.h * c.k);
-    if (work.width !== W2 || work.height !== H) {
+    const W2 = Math.round(c.w * c.k), H2 = Math.round(c.h * c.k);
+    if (work.width !== W2 || work.height !== H2) {
       work.width = W2;
-      work.height = H;
+      work.height = H2;
     }
-    wctx.drawImage(pic, c.x, c.y, c.w, c.h, 0, 0, W2, H);
-    return wctx.getImageData(0, 0, W2, H);
+    wctx.drawImage(pic, c.x, c.y, c.w, c.h, 0, 0, W2, H2);
+    return wctx.getImageData(0, 0, W2, H2);
   }
   function search(w, h) {
     if (now2() < tryAt) return null;
@@ -16925,7 +17723,7 @@ html:not([data-web]) .web{display:none}
     status({ waiting: l.note ? NOTES[l.note] ?? l.note : live.told && !after ? "Ansage steht. Die Kugel l\xE4uft noch." : "Kessel erkannt. Warte auf den Wurf.", tracking: "Die Kugel l\xE4uft.", called: live.told || l.bet && engine.memory.spins.length ? "Ansage steht." : "Die Kugel l\xE4uft.", settling: "Die Kugel ist gefallen. Lese das Ergebnis.", result: "Runde beendet." }[engine.phase] + (slow > 60 ? " Zu wenige Bilder je Sekunde f\xFCr gute Ansagen." : ""));
     if (performance.now() - drawn > 100 || engine.phase !== before) drawCall();
   }
-  var status = (s) => text2("status", s);
+  var status = (s) => text3("status", s);
   var NOTES = {
     "The picture changed during the spin. Waiting for the next one.": "Das Bild hat gewechselt. Warte auf die n\xE4chste Runde.",
     "Lost the ball. Waiting for the next spin.": "Kugel verloren. Warte auf die n\xE4chste Runde.",
@@ -17046,27 +17844,72 @@ html:not([data-web]) .web{display:none}
   var painted = 0;
   function paint(force = false) {
     const now3 = performance.now(), hurry = exact && source === "video";
-    if (!force && now3 - painted < (hurry ? 300 : 15)) return;
+    if (!force && now3 - painted < (hurry ? 300 : cockpit.on && source !== "sim" ? 38 : 15)) return;
     painted = now3;
     const size2 = wheelBox.clientWidth;
     if (!size2) return;
     wheel.fit(size2, hurry ? 1 : Math.min(2, devicePixelRatio || 1));
     wheel.draw(scene());
+    cockpit.draw(moments());
+  }
+  var cockpit = new Cockpit($2("livebox"), $2("stage"), [0.9, 1.3], "Sobald die Kugel l\xE4uft, kommt hier der Aufprall n\xE4her.", () => paint(true), false, true);
+  var fixed = null;
+  function moments() {
+    const t = mediaNow(), seq = sequence(layout), N5 = seq.length, l = engine.live, { told, touch, now: now3 } = live, f2 = after ? null : live.newest, even = new Array(N5).fill(1 / N5), sim = source === "sim" && sm.spin && !after ? sm.clock - sm.t0 : null;
+    if (engine.phase === "called") fixed ??= t;
+    else fixed = null;
+    const times = { ...NOTHING };
+    let p = even;
+    if (after) {
+      const rest = after.story?.rest ?? 0;
+      Object.assign(times, { real: -rest, rest: 0 });
+      p = after.p ?? even;
+    } else if (f2) {
+      const due = f2.t + f2.f.wait - t;
+      p = (now3 ?? told ?? f2).p;
+      Object.assign(times, { call: told ? told.at - t : null, close: told && told.left !== null ? told.at + told.left - t : null, touch: touch ? null : Math.max(0, due), early: Math.max(0, due) - 0.78 * Math.max(0, f2.f.wait - f2.f.early), late: Math.max(0, due) + 0.78 * Math.max(0, f2.f.late - f2.f.wait), deflector: touch?.deflector ?? f2.f.deflector, real: touch ? Math.min(0, touch.t - t) : null, rest: touch && live.still !== null ? Math.min(0, touch.t + live.still - t) : null });
+    } else if (engine.phase !== "waiting" && l.timeToDrop !== null) {
+      const s = sm.spin, down = sim !== null && s && sim >= s.touchT;
+      p = l.bet && l.probs ? l.probs : even;
+      Object.assign(times, { call: fixed === null ? null : fixed - t, touch: down ? null : l.timeToDrop, real: down ? s.touchT - sim : null, rest: down && sim >= s.restT ? s.restT - sim : null });
+    }
+    if (!after && live.running) times.laps = live.early.passes.map((v) => v.t[v.t.length - 1] - t);
+    const whole = N5 === 37 ? weigh2(p, after ? "done" : now3 ? "closing" : p === even ? "open" : "called") : weigh2(new Array(37).fill(1 / 37), "open"), numbers = shownCentre.map((i) => seq[i]), order = [...p].sort((a, b) => b - a);
+    let sum = 0, left = 0;
+    while (sum < 0.9 && left < N5) sum += order[left++];
+    const flash = after ? { key: "rest" + after.index + log.length, kind: "rest", big: `Gefallen ist die ${seq[after.index]}`, small: after.off === null ? "ohne Ansage" : Math.abs(after.off) <= REACH ? "im angesagten Zentrum" : `${fields2(after.off)} neben der Ansage` } : touch && t - touch.t < 1.6 ? { key: `touch${touch.t}`, kind: "touch", big: `Aufprall an Raute ${touch.deflector}`, small: `darunter lag die ${seq[mod(Math.round(touch.pocket), N5)]}` } : told && t - told.at < 1.6 ? { key: `call${told.at}`, kind: "call", big: `Ansage ${seq[told.centre]}`, small: `und ${REACH} Nachbarn auf jeder Seite` } : told && told.left !== null && t - told.at - told.left >= 0 && t - told.at - told.left < 1.3 ? { key: `close${told.at}`, kind: "close", big: "Setzschluss", small: "Die Ansage steht." } : null;
+    return {
+      times,
+      field: { p, top: Math.max(0.08, 1.12 * Math.max(...p)), left, called: after || told ? after?.centre ?? told.chips.map((v) => v.pocket) : shownCentre, result: after ? seq[after.index] : null },
+      seq,
+      odds: whole,
+      centre: N5 === 37 && shownCentre.length ? shownCentre[REACH] : null,
+      best: now3?.pocket ?? (shownCentre.length ? shownCentre[REACH] : null),
+      mine: null,
+      result: after && N5 === 37 ? after.index : null,
+      name: { none: "Keine Quelle", sim: "Simulator", screen: "Geteilter Bildschirm", camera: "Kamera", video: "Video" }[source],
+      title: after ? "Angesagt waren" : now3 ? "Jetzt am ehesten" : told || engine.phase === "called" ? "Ansage" : numbers.length ? "Ansage entsteht" : "Ansage folgt",
+      numbers,
+      head: $2("chead").textContent ?? "",
+      line: $2("csub").textContent ?? "",
+      note: "Zum \xDCben, ohne Geld. Ein Vorteil bei der Gewinnzahl ist nicht bewiesen.",
+      flash
+    };
   }
   var animate = () => {
     paint();
     requestAnimationFrame(animate);
   };
   var drawn = 0;
-  var de2 = (v, d = 1) => v.toFixed(d).replace(".", ",").replace("-", "\u2212");
-  var pct = (v, d = 0) => de2(100 * v, d) + " %";
+  var de3 = (v, d = 1) => v.toFixed(d).replace(".", ",").replace("-", "\u2212");
+  var pct = (v, d = 0) => de3(100 * v, d) + " %";
   var chip2 = (i, tag = "span") => {
     const n = sequence(layout)[i], e2 = document.createElement(tag);
     e2.className = "n " + colourOf(n);
     e2.textContent = n;
     return e2;
   };
-  var text2 = (id, s) => {
+  var text3 = (id, s) => {
     const e2 = $2(id);
     if (e2.textContent !== s) e2.textContent = s;
   };
@@ -17110,14 +17953,14 @@ html:not([data-web]) .web{display:none}
       pockets2 = sectorPockets({ start: mod(now3.pocket - REACH, N5), width: CENTRE }, N5);
       time = null;
       head = live.still === null ? `Aufprall an Raute ${touch.deflector}` : `Die Kugel liegt bei der ${seq[now3.pocket]}`;
-      sub = `Unter der Kugel lag die ${seq[mod(Math.round(touch.pocket), N5)]}. ${live.still === null ? `Seit ${de2(now3.t)} Sekunden springt sie \xFCber die F\xE4cher.` : `Nach ${de2(live.still)} Sekunden lag sie still.`}`;
+      sub = `Unter der Kugel lag die ${seq[mod(Math.round(touch.pocket), N5)]}. ${live.still === null ? `Seit ${de3(now3.t)} Sekunden springt sie \xFCber die F\xE4cher.` : `Nach ${de3(live.still)} Sekunden lag sie still.`}`;
       stake = `Jetzt in Frage: ${seq[now3.pocket]} und ${REACH} Nachbarn auf jeder Seite`;
       why = told ? `Angesagt und fest ist die ${seq[told.centre]} mit Nachbarn.` : "In dieser Runde gab es keine Ansage.";
     } else if (told) {
       p = told.p;
       pockets2 = told.chips.map((v2) => v2.pocket);
       head = "Ansage steht";
-      sub = told.left !== null ? `Festgelegt ${de2(told.left)} Sekunden vor Setzschluss.` : "Festgelegt vor Setzschluss.";
+      sub = told.left !== null ? `Festgelegt ${de3(told.left)} Sekunden vor Setzschluss.` : "Festgelegt vor Setzschluss.";
     } else if (live.silent) {
       head = "Keine Ansage in dieser Runde";
       sub = "Kugel und Kessel waren bis 2 Sekunden vor Setzschluss nicht sicher gemessen.";
@@ -17151,11 +17994,11 @@ html:not([data-web]) .web{display:none}
       why ||= `Gedachter Einsatz: ${CENTRE} Chips, einer je Zahl.`;
     }
     const aim = f2 && !after && !touch ? `Erster Aufprall: am ehesten an Raute ${f2.deflector}, mit der ${seq[f2.pocket]} darunter. Auf ${REACH} F\xE4cher genau mit ${pct(f2.sure)}${told && live.draft ? `, bei der Ansage waren es ${pct(told.f.sure)}` : ""}.`.replaceAll(" %", "\xA0%") : "";
-    text2("chead", head);
-    text2("csub", sub);
-    text2("stake", stake);
-    text2("why", why);
-    text2("aim", aim);
+    text3("chead", head);
+    text3("csub", sub);
+    text3("stake", stake);
+    text3("why", why);
+    text3("aim", aim);
     $2("stake").hidden = !stake;
     $2("why").hidden = !why;
     $2("csub").hidden = !sub;
@@ -17163,29 +18006,29 @@ html:not([data-web]) .web{display:none}
     shownCentre = pockets2;
     drawCentre(pockets2, hit, faint);
     const chance = p && pockets2.length ? pockets2.reduce((a, i) => a + p[i], 0) : null;
-    text2("fprob", chance === null ? "\u2013" : pct(chance, chance < 0.3 ? 1 : 0));
-    text2("fluck", pct(luck, 1));
-    text2("fprobl", touch && now3 && !after ? "Chance f\xFCr diese sieben" : "Chance f\xFCrs Zentrum");
+    text3("fprob", chance === null ? "\u2013" : pct(chance, chance < 0.3 ? 1 : 0));
+    text3("fluck", pct(luck, 1));
+    text3("fprobl", touch && now3 && !after ? "Chance f\xFCr diese sieben" : "Chance f\xFCrs Zentrum");
     const past = after ? after.story?.rest ?? null : touch && now3 ? live.still ?? now3.t : null;
-    text2("ftimel", past === null ? "bis zum Aufprall" : after || live.still !== null ? "vom Aufprall bis zur Ruhe" : "seit dem Aufprall");
-    text2("ftime", past !== null ? `${de2(past)} s` : time !== null && time > 0 ? `${de2(time)} s` : "\u2013");
+    text3("ftimel", past === null ? "bis zum Aufprall" : after || live.still !== null ? "vom Aufprall bis zur Ruhe" : "seit dem Aufprall");
+    text3("ftime", past !== null ? `${de3(past)} s` : time !== null && time > 0 ? `${de3(time)} s` : "\u2013");
     const v = st ? [st.speed, st.w / TAU] : !after && l.ballSpeed ? [l.ballSpeed / TAU, Math.abs(l.rotorSpeed) / TAU] : null;
-    text2("fspeed", v ? de2(v[0], 2) : "\u2013");
-    text2("fwheel", v ? de2(v[1], 2) : "\u2013");
-    text2("fdefl", touch && !after ? `Raute ${touch.deflector}` : f2 ? `Raute ${f2.deflector}` : "\u2013");
-    text2("fdefll", touch && !after ? "gemessener Aufprall" : f2 ? `erwarteter Aufprall (${pct(f2.share)})` : "erwarteter Aufprall");
+    text3("fspeed", v ? de3(v[0], 2) : "\u2013");
+    text3("fwheel", v ? de3(v[1], 2) : "\u2013");
+    text3("fdefl", touch && !after ? `Raute ${touch.deflector}` : f2 ? `Raute ${f2.deflector}` : "\u2013");
+    text3("fdefll", touch && !after ? "gemessener Aufprall" : f2 ? `erwarteter Aufprall (${pct(f2.share)})` : "erwarteter Aufprall");
     drawFlow();
     drawChances(p, pockets2);
   }
   function drawFlow() {
-    const demo = source !== "sim" && source !== "camera" && store === "real" && layout === "european";
+    const demo = source !== "sim" && source !== "camera" && store2 === "real" && layout === "european";
     $2("flow").hidden = !demo;
     if (!demo) {
       $2("times").hidden = true;
       return;
     }
     const seq = sequence(layout), { told, touch, state, on } = live, s = after ? after.told?.f.state ?? null : state, call = after ? after.told : told, hit = after ? after.story?.touch ?? null : touch, step = after ? 3 : hit ? 2 : call ? on ? 1 : 2 : 0;
-    const says = [s ? `${de2(s.lap, 2)} s je Umlauf` : live.running && !after ? "Kugel l\xE4uft" : "\u2013", call ? `${seq[call.centre]} mit Nachbarn` : live.silent && !after ? "keine" : "\u2013", hit ? `Raute ${hit.deflector}, Zahl ${seq[mod(Math.round(hit.pocket), seq.length)]}` : call && !after ? `erwartet: Raute ${live.newest.f.deflector}` : "\u2013", after?.off != null ? Math.abs(after.off) <= REACH ? "im Zentrum" : `${fields2(after.off)} daneben` : "\u2013"];
+    const says = [s ? `${de3(s.lap, 2)} s je Umlauf` : live.running && !after ? "Kugel l\xE4uft" : "\u2013", call ? `${seq[call.centre]} mit Nachbarn` : live.silent && !after ? "keine" : "\u2013", hit ? `Raute ${hit.deflector}, Zahl ${seq[mod(Math.round(hit.pocket), seq.length)]}` : call && !after ? `erwartet: Raute ${live.newest.f.deflector}` : "\u2013", after?.off != null ? Math.abs(after.off) <= REACH ? "im Zentrum" : `${fields2(after.off)} daneben` : "\u2013"];
     [...$2("flow").children].forEach((li, i) => {
       li.className = i === step && (live.running || call || after) ? "now" : "";
       const e2 = li.lastElementChild;
@@ -17193,12 +18036,12 @@ html:not([data-web]) .web{display:none}
     });
     const c = live.clocks, ms = (k) => {
       const v = c.usual(k);
-      return v === null ? null : de2(v, 1);
+      return v === null ? null : de3(v, 1);
     }, parts = [["call", "Ansage"], ["low", "Bild der tiefen Kamera"], ["follow", "Bild beim Aufprall"], ["narrow", "gerechnete Wege nachschlagen"]].flatMap(([k, n]) => {
       const v = ms(k);
       return v ? [`${n} ${v}`] : [];
     });
-    text2("times", parts.length ? `Rechenzeit in Tausendstelsekunden: ${parts.join(", ")}.` : "");
+    text3("times", parts.length ? `Rechenzeit in Tausendstelsekunden: ${parts.join(", ")}.` : "");
     $2("times").hidden = !parts.length;
   }
   var fields2 = (n) => Math.abs(n) === 1 ? "1 Fach" : `${Math.abs(n)} F\xE4cher`;
@@ -17206,54 +18049,54 @@ html:not([data-web]) .web{display:none}
   function drawChances(p, pockets2) {
     $2("oddsbox").hidden = !p;
     if (!p) return;
-    const box = $2("odds"), seq = sequence(layout), N5 = seq.length, W2 = Math.max(260, box.clientWidth), H = 104, w = W2 / N5, top = Math.max(0.045, ...p) * 1.06, y = (v) => H - H * v / top, key = p.map((v) => v.toFixed(4)).join() + pockets2.join() + W2;
+    const box = $2("odds"), seq = sequence(layout), N5 = seq.length, W2 = Math.max(260, box.clientWidth), H2 = 104, w = W2 / N5, top = Math.max(0.045, ...p) * 1.06, y = (v) => H2 - H2 * v / top, key = p.map((v) => v.toFixed(4)).join() + pockets2.join() + W2;
     if (box.dataset.key === key) return;
     box.dataset.key = key;
     const bars = p.map((v, i) => {
-      const h = H - y(v), x = i * w + 1, b = w - 2, r = Math.min(3, h), on = pockets2.includes(i);
-      return `<path class="mark" d="M${x.toFixed(1)} ${H}V${(H - h + r).toFixed(1)}q0 ${-r} ${r} ${-r}h${(b - 2 * r).toFixed(1)}q${r} 0 ${r} ${r}V${H}Z" fill="${on ? "#b0182a" : "#b9ac8f"}"/><rect class="hit" x="${(i * w).toFixed(1)}" y="0" width="${w.toFixed(1)}" height="${H + 20}" fill="transparent" data-tip="${seq[i]}: ${pct(v, 1)}"/>`;
+      const h = H2 - y(v), x = i * w + 1, b = w - 2, r = Math.min(3, h), on = pockets2.includes(i);
+      return `<path class="mark" d="M${x.toFixed(1)} ${H2}V${(H2 - h + r).toFixed(1)}q0 ${-r} ${r} ${-r}h${(b - 2 * r).toFixed(1)}q${r} 0 ${r} ${r}V${H2}Z" fill="${on ? "#b0182a" : "#b9ac8f"}"/><rect class="hit" x="${(i * w).toFixed(1)}" y="0" width="${w.toFixed(1)}" height="${H2 + 20}" fill="transparent" data-tip="${seq[i]}: ${pct(v, 1)}"/>`;
     }).join("");
     const m = pockets2.length ? pockets2[pockets2.length - 1 >> 1] : -1, ly = y(1 / N5);
-    box.innerHTML = `<svg viewBox="0 -22 ${W2} ${H + 44}" role="img" aria-label="Chance je Zahl in Kesselreihenfolge">${bars}<path d="M0 ${H}H${W2}" stroke="#1f1b16"/><path d="M0 ${ly.toFixed(1)}H${W2}" stroke="#1f1b16" stroke-dasharray="3 4"/><text x="0" y="-9">gestrichelt: Zufall, ${pct(1 / N5, 1)}</text>${m >= 0 ? `<text x="${Math.max(12, Math.min(W2 - 12, (m + 0.5) * w)).toFixed(1)}" y="${H + 18}" text-anchor="middle" style="fill:#1f1b16;font-weight:600">${seq[m]}</text>` : ""}</svg>`;
+    box.innerHTML = `<svg viewBox="0 -22 ${W2} ${H2 + 44}" role="img" aria-label="Chance je Zahl in Kesselreihenfolge">${bars}<path d="M0 ${H2}H${W2}" stroke="#1f1b16"/><path d="M0 ${ly.toFixed(1)}H${W2}" stroke="#1f1b16" stroke-dasharray="3 4"/><text x="0" y="-9">gestrichelt: Zufall, ${pct(1 / N5, 1)}</text>${m >= 0 ? `<text x="${Math.max(12, Math.min(W2 - 12, (m + 0.5) * w)).toFixed(1)}" y="${H2 + 18}" text-anchor="middle" style="fill:#1f1b16;font-weight:600">${seq[m]}</text>` : ""}</svg>`;
   }
   var mine = () => log.filter((r) => !r.early || r.by === BY);
   function rowsOf() {
     const seq = sequence(layout), N5 = seq.length;
-    if (store !== "real") return engine.memory.spins.map((r) => ({ result: seq[r.result], off: r.off ?? null, centre: r.off === void 0 ? null : seq[mod(r.result - r.off, N5)], won: r.off === void 0 ? null : Math.abs(r.off) <= REACH ? 36 - CENTRE : -CENTRE }));
+    if (store2 !== "real") return engine.memory.spins.map((r) => ({ result: seq[r.result], off: r.off ?? null, centre: r.off === void 0 ? null : seq[mod(r.result - r.off, N5)], won: r.off === void 0 ? null : Math.abs(r.off) <= REACH ? 36 - CENTRE : -CENTRE }));
     return mine().map((r) => {
       const i = seq.indexOf(r.result), c = r.early ? seq.indexOf(r.early.best[REACH]) : -1, off = r.early && c >= 0 && i >= 0 ? mod(i - c + (N5 >> 1), N5) - (N5 >> 1) : r.off ?? null;
       return { result: r.result, off, centre: off === null || i < 0 ? null : seq[mod(i - off, N5)], won: off === null ? null : Math.abs(off) <= REACH ? 36 - CENTRE : -CENTRE, miss: r.story?.touch.hidden ? void 0 : r.story?.called?.miss, late: r.story?.touch.hidden ? void 0 : r.story?.late?.miss };
     });
   }
   function drawDistances(rows) {
-    const r = rows.filter((v) => v.off !== null).slice(-60), box = $2("dist"), W2 = Math.max(260, box.clientWidth), H = 172, half = sequence(layout).length >> 1, y = (o) => 10 + (o + half) / (2 * half) * (H - 20), x0 = 40, dx = Math.min(15, (W2 - x0 - 14) / Math.max(1, r.length));
+    const r = rows.filter((v) => v.off !== null).slice(-60), box = $2("dist"), W2 = Math.max(260, box.clientWidth), H2 = 172, half = sequence(layout).length >> 1, y = (o) => 10 + (o + half) / (2 * half) * (H2 - 20), x0 = 40, dx = Math.min(15, (W2 - x0 - 14) / Math.max(1, r.length));
     if (!r.length) {
       box.replaceChildren();
       return;
     }
     const dots = r.map((v, i) => {
       const on = Math.abs(v.off) <= REACH, x = (x0 + 10 + i * dx).toFixed(1), q = y(v.off).toFixed(1);
-      return `<rect class="hit" x="${(+x - dx / 2).toFixed(1)}" y="0" width="${dx.toFixed(1)}" height="${H}" fill="transparent" data-tip="${v.result} gefallen, ${v.centre} angesagt: ${v.off ? fields2(v.off) + " daneben" : "genau getroffen"}"/><circle class="mark" cx="${x}" cy="${q}" r="${on ? 5 : 4}" fill="${on ? "#b0182a" : "#f7f0df"}" stroke="${on ? "#f7f0df" : "#655b4b"}" stroke-width="1.6" pointer-events="none"/>`;
+      return `<rect class="hit" x="${(+x - dx / 2).toFixed(1)}" y="0" width="${dx.toFixed(1)}" height="${H2}" fill="transparent" data-tip="${v.result} gefallen, ${v.centre} angesagt: ${v.off ? fields2(v.off) + " daneben" : "genau getroffen"}"/><circle class="mark" cx="${x}" cy="${q}" r="${on ? 5 : 4}" fill="${on ? "#b0182a" : "#f7f0df"}" stroke="${on ? "#f7f0df" : "#655b4b"}" stroke-width="1.6" pointer-events="none"/>`;
     }).join("");
     const under = W2 < 330 ? ["F\xE4cher neben der Ansage.", "Streifen: das Zentrum."] : ["F\xE4cher neben der Ansage. Streifen: das Zentrum."];
-    box.innerHTML = `<svg viewBox="0 0 ${W2} ${H + 2 + 18 * under.length}" role="img" aria-label="Abstand jeder Runde vom angesagten Zentrum in F\xE4chern"><rect x="${x0}" y="${(y(-REACH) - 5).toFixed(1)}" width="${W2 - x0}" height="${(y(REACH) - y(-REACH) + 10).toFixed(1)}" fill="#ecdcbf"/><path d="M${x0} ${y(0)}H${W2}" stroke="#a89a7c"/><text x="${x0 - 8}" y="${y(-half) + 8}" text-anchor="end">\u2212${half}</text><text x="${x0 - 8}" y="${y(0) + 5}" text-anchor="end">0</text><text x="${x0 - 8}" y="${y(half)}" text-anchor="end">+${half}</text>${dots}${under.map((v, i) => `<text x="0" y="${H + 17 + 18 * i}">${v}</text>`).join("")}</svg>`;
+    box.innerHTML = `<svg viewBox="0 0 ${W2} ${H2 + 2 + 18 * under.length}" role="img" aria-label="Abstand jeder Runde vom angesagten Zentrum in F\xE4chern"><rect x="${x0}" y="${(y(-REACH) - 5).toFixed(1)}" width="${W2 - x0}" height="${(y(REACH) - y(-REACH) + 10).toFixed(1)}" fill="#ecdcbf"/><path d="M${x0} ${y(0)}H${W2}" stroke="#a89a7c"/><text x="${x0 - 8}" y="${y(-half) + 8}" text-anchor="end">\u2212${half}</text><text x="${x0 - 8}" y="${y(0) + 5}" text-anchor="end">0</text><text x="${x0 - 8}" y="${y(half)}" text-anchor="end">+${half}</text>${dots}${under.map((v, i) => `<text x="0" y="${H2 + 17 + 18 * i}">${v}</text>`).join("")}</svg>`;
   }
   function drawRecord() {
-    const m = store === "real" && mine().some((l) => l.early) ? live.memory : engine.memory, s = summary(m), ok = s.evidence >= EVIDENCE_NEEDED, rows = rowsOf(), called = rows.filter((r) => r.off !== null), hits = called.filter((r) => Math.abs(r.off) <= REACH).length, n = called.length, luck = CENTRE / sequence(layout).length;
-    text2("fhits", `${hits} von ${n}`);
-    text2("etext", n ? `Zufall tr\xE4fe das Zentrum in ${n === 1 ? "einer Ansage" : n + " Ansagen"} etwa ${de2(n * luck)} Mal.${store === "sim" ? " Simulierte Runden." : ""}` : `Jede fertige Runde mit Ansage z\xE4hlt hier. Zufall trifft in ${pct(luck, 1)} der Runden.`);
-    text2("verdict", ok ? store === "sim" ? "Am simulierten Kessel schlagen die Ansagen den Zufall deutlich. Er l\xE4uft gleichm\xE4\xDFiger als ein echter und ist deshalb leichter." : "Die Ansagen schlagen den Zufall an diesem Kessel deutlich." : n < 10 ? "F\xFCr ein Urteil ist es zu fr\xFCh." : "Ein Vorteil gegen\xFCber dem Zufall ist bisher nicht gezeigt.");
+    const m = store2 === "real" && mine().some((l) => l.early) ? live.memory : engine.memory, s = summary(m), ok = s.evidence >= EVIDENCE_NEEDED, rows = rowsOf(), called = rows.filter((r) => r.off !== null), hits = called.filter((r) => Math.abs(r.off) <= REACH).length, n = called.length, luck = CENTRE / sequence(layout).length;
+    text3("fhits", `${hits} von ${n}`);
+    text3("etext", n ? `Zufall tr\xE4fe das Zentrum in ${n === 1 ? "einer Ansage" : n + " Ansagen"} etwa ${de3(n * luck)} Mal.${store2 === "sim" ? " Simulierte Runden." : ""}` : `Jede fertige Runde mit Ansage z\xE4hlt hier. Zufall trifft in ${pct(luck, 1)} der Runden.`);
+    text3("verdict", ok ? store2 === "sim" ? "Am simulierten Kessel schlagen die Ansagen den Zufall deutlich. Er l\xE4uft gleichm\xE4\xDFiger als ein echter und ist deshalb leichter." : "Die Ansagen schlagen den Zufall an diesem Kessel deutlich." : n < 10 ? "F\xFCr ein Urteil ist es zu fr\xFCh." : "Ein Vorteil gegen\xFCber dem Zufall ist bisher nicht gezeigt.");
     $2("ebar").style.width = Math.max(1.5, Math.min(100, 100 * Math.log(Math.max(1, s.evidence)) / Math.log(EVIDENCE_NEEDED))) + "%";
-    text2("bias", `Der Balken ist voll, wenn die Ansagen ${EVIDENCE_NEEDED}-mal besser zu den Ergebnissen passen als Zufall.` + (s.biasP === null ? "" : s.biasP < 0.01 ? " Einige Zahlen fallen auff\xE4llig oft, das kann an einem abgenutzten Kessel liegen." : " Keine Zahl f\xE4llt auff\xE4llig oft."));
+    text3("bias", `Der Balken ist voll, wenn die Ansagen ${EVIDENCE_NEEDED}-mal besser zu den Ergebnissen passen als Zufall.` + (s.biasP === null ? "" : s.biasP < 0.01 ? " Einige Zahlen fallen auff\xE4llig oft, das kann an einem abgenutzten Kessel liegen." : " Keine Zahl f\xE4llt auff\xE4llig oft."));
     const touched = rows.filter((r) => r.miss !== void 0), close = (v) => v !== void 0 && Math.abs(v) <= REACH + 0.5, near3 = touched.filter((r) => close(r.miss)).length, later = touched.filter((r) => r.late !== void 0);
-    text2("touches", touched.length ? `Beim ersten Aufprall auf eine Raute lag die Ansage in ${near3} von ${touched.length} gemessenen Runden h\xF6chstens ${REACH} F\xE4cher daneben. Zufall tr\xE4fe das etwa ${de2(touched.length * luck)} Mal.${later.length ? ` Mit der letzten Rechnung vor Setzschluss waren es ${later.filter((r) => close(r.late)).length} von ${later.length}.` : ""} Der Weg danach entscheidet sich erst beim Springen.` : "");
+    text3("touches", touched.length ? `Beim ersten Aufprall auf eine Raute lag die Ansage in ${near3} von ${touched.length} gemessenen Runden h\xF6chstens ${REACH} F\xE4cher daneben. Zufall tr\xE4fe das etwa ${de3(touched.length * luck)} Mal.${later.length ? ` Mit der letzten Rechnung vor Setzschluss waren es ${later.filter((r) => close(r.late)).length} von ${later.length}.` : ""} Der Weg danach entscheidet sich erst beim Springen.` : "");
     $2("touches").hidden = !touched.length;
     drawDistances(rows);
     drawStory();
     drawLearned();
     $2("lastbox").hidden = !rows.length;
     const won = called.map((r) => r.won), sum = won.reduce((a, b) => a + b, 0), swing = 2 * 14.1 * Math.sqrt(n);
-    text2("fun", n ? `Gedachte Chips, ${CENTRE} je Ansage: ${sum > 0 ? "+" : ""}${de2(sum, 0)}. Zufall allein bewegt diese Zahl um bis zu ${de2(swing, 0)}. Aufprall und Ende zeigen den Abstand zur Ansage in F\xE4chern.` : "Noch ohne Ansagen.");
+    text3("fun", n ? `Gedachte Chips, ${CENTRE} je Ansage: ${sum > 0 ? "+" : ""}${de3(sum, 0)}. Zufall allein bewegt diese Zahl um bis zu ${de3(swing, 0)}. Aufprall und Ende zeigen den Abstand zur Ansage in F\xE4chern.` : "Noch ohne Ansagen.");
     $2("last").replaceChildren(...rows.slice(-60).reverse().map((r) => {
       const tr = document.createElement("tr"), cell2 = (v) => {
         const d = document.createElement("td");
@@ -17270,19 +18113,19 @@ html:not([data-web]) .web{display:none}
     }));
   }
   function drawStory() {
-    const s = store === "real" ? mine().reverse().find((r) => r.story)?.story : null, box = $2("storybox");
+    const s = store2 === "real" ? mine().reverse().find((r) => r.story)?.story : null, box = $2("storybox");
     box.hidden = !s;
     if (!s) return;
     const seq = sequence(layout), N5 = seq.length, name = (v) => seq[mod(Math.round(v), N5)], c = s.called, q = s.parts ?? null, last = s.line?.[s.line.length - 1]?.way, near3 = Math.round(s.way) % N5, way = last === void 0 ? near3 : near3 + N5 * Math.round((last - near3) / N5), whole = c ? apart(s.touch.dir * (s.result - c.centre)) : 0;
-    text2("shead", `So fiel die ${seq[s.result]}`);
-    text2("sline", `Die Kugel traf zuerst Raute ${s.touch.deflector}, mit ${de2(s.touch.speed, 2)} Umdrehungen je Sekunde. Unter ihr lag in dem Moment die ${name(s.touch.pocket)}. ${way > 0 ? `Von dort lief sie noch ${fields2(way)} weiter, bis sie lag.` : way ? `Am Ende lag sie ${fields2(way)} davor.` : "Dort blieb sie am Ende auch liegen."}${s.touch.hidden ? " Der Aufprall lag hinter dem vorderen Rand und ist aus der Bahn berechnet." : ""}`);
+    text3("shead", `So fiel die ${seq[s.result]}`);
+    text3("sline", `Die Kugel traf zuerst Raute ${s.touch.deflector}, mit ${de3(s.touch.speed, 2)} Umdrehungen je Sekunde. Unter ihr lag in dem Moment die ${name(s.touch.pocket)}. ${way > 0 ? `Von dort lief sie noch ${fields2(way)} weiter, bis sie lag.` : way ? `Am Ende lag sie ${fields2(way)} davor.` : "Dort blieb sie am Ende auch liegen."}${s.touch.hidden ? " Der Aufprall lag hinter dem vorderen Rand und ist aus der Bahn berechnet." : ""}`);
     const other = c ? apart(s.touch.dir * (s.touch.deflector - c.deflector) * N5 / 8) : 0, shares = q ? rounded([other, apart(q.ball - other), q.wheel, apart((q.bounce ?? 0) + q.pockets)], whole) : null, moved = (v) => v === void 0 ? "" : v ? `${v > 0 ? "+" : "\u2212"}${fields2(v)}` : "0";
     const plan = c ? Math.round(typical(c.way).end) : 0, more = c ? way - plan : 0;
-    text2("sround", `${plan} gerechnet, ${de2(way, 0)} in echt: Der Kessel ist rund und hat ${N5} F\xE4cher, deshalb liegen beide Enden nur ${fields2(shares?.[3] ?? 0)} auseinander.`);
+    text3("sround", `${plan} gerechnet, ${de3(way, 0)} in echt: Der Kessel ist rund und hat ${N5} F\xE4cher, deshalb liegen beide Enden nur ${fields2(shares?.[3] ?? 0)} auseinander.`);
     $2("sround").hidden = !shares || Math.abs(more) <= N5 / 2;
-    const rows = [["Raute", c ? String(c.deflector) : "\u2013", String(s.touch.deflector), other ? moved(shares?.[0]) : ""], ["Sekunden bis zum Aufprall", c ? de2(c.time) : "\u2013", de2(s.time), moved(shares?.[1])]];
-    if (q?.turned) rows.push([`Umdrehungen des Kessels nach ${de2(s.time)} s`, de2(q.turned[0], 2), de2(q.turned[1], 2), moved(shares?.[2])]);
-    rows.push(["Zahl unter der Kugel", c ? name(c.pocket) : "\u2013", name(s.touch.pocket), ""], ["F\xE4cher von dort bis zum Ende", c ? String(plan) : "\u2013", de2(way, 0), moved(shares?.[3])], ["Endfach", c ? seq[c.centre] : "\u2013", seq[s.result], c ? moved(whole) : ""]);
+    const rows = [["Raute", c ? String(c.deflector) : "\u2013", String(s.touch.deflector), other ? moved(shares?.[0]) : ""], ["Sekunden bis zum Aufprall", c ? de3(c.time) : "\u2013", de3(s.time), moved(shares?.[1])]];
+    if (q?.turned) rows.push([`Umdrehungen des Kessels nach ${de3(s.time)} s`, de3(q.turned[0], 2), de3(q.turned[1], 2), moved(shares?.[2])]);
+    rows.push(["Zahl unter der Kugel", c ? name(c.pocket) : "\u2013", name(s.touch.pocket), ""], ["F\xE4cher von dort bis zum Ende", c ? String(plan) : "\u2013", de3(way, 0), moved(shares?.[3])], ["Endfach", c ? seq[c.centre] : "\u2013", seq[s.result], c ? moved(whole) : ""]);
     $2("story").replaceChildren(...rows.map((r) => {
       const tr = document.createElement("tr");
       r.forEach((v, k) => {
@@ -17298,27 +18141,27 @@ html:not([data-web]) .web{display:none}
       });
       return tr;
     }));
-    text2("swhy", !c ? "In dieser Runde gab es keine Ansage." : q ? because(q, s, more, shares) : `Bis zum Aufprall lag die Ansage ${Math.round(c.miss) ? fields2(Math.round(c.miss)) + " daneben" : "genau richtig"}.`);
+    text3("swhy", !c ? "In dieser Runde gab es keine Ansage." : q ? because(q, s, more, shares) : `Bis zum Aufprall lag die Ansage ${Math.round(c.miss) ? fields2(Math.round(c.miss)) + " daneben" : "genau richtig"}.`);
     drawCourse(s);
   }
   function drawLearned() {
     const box = $2("learnbox");
-    box.hidden = store !== "real" || layout !== "european";
+    box.hidden = store2 !== "real" || layout !== "european";
     if (box.hidden) return;
     const K = steer.know, far = K.far[0], N5 = sequence(layout).length, L = known2.lessons, own = K.rounds - begun.know.rounds, last = L[L.length - 1], since = L.length - 1 - L.map((v) => !!v.fresh).lastIndexOf(true), here = L.some((v) => v.fresh) ? `, ${since + 1 === 1 ? "eine Runde" : `${since + 1} Runden`} davon seit der letzten Pause` : "";
-    text2("lhead", `F\xFCr den Tisch ist kein Wert fest eingestellt. Nach jeder Runde vergleicht die Steuerung ihre Rechnung mit dem, was wirklich war, und stellt sich neu ein. Bisher hat sie ${K.rounds} Runden der Gratis-Demo gesehen${own > 0 ? here : ""}.`);
-    text2("lchange", de2(middleOf(K.change).middle, 2));
-    text2("lbrake", `${de2(100 * K.brake[0], 1)} %`);
-    text2("lfar", `${Math.round(mod(Math.atan2(far.s, far.c) / TAU * N5, N5))}`);
-    text2("llast", last?.real != null ? `Letzte Runde: gerechnet mit ${de2(last.told, 2)}, gemessen ${de2(last.real, 2)}.${last.wheel !== null && Math.abs(last.wheel) >= 0.5 ? ` Der Kessel stand beim Aufprall ${fields2(Math.round(Math.abs(last.wheel)))} anders als gerechnet.` : ""}` : "");
-    const P = L.filter((v) => v.real !== null), plot = $2("change"), W2 = Math.max(260, plot.clientWidth), H = 150, x0 = 34;
+    text3("lhead", `F\xFCr den Tisch ist kein Wert fest eingestellt. Nach jeder Runde vergleicht die Steuerung ihre Rechnung mit dem, was wirklich war, und stellt sich neu ein. Bisher hat sie ${K.rounds} Runden der Gratis-Demo gesehen${own > 0 ? here : ""}.`);
+    text3("lchange", de3(middleOf(K.change).middle, 2));
+    text3("lbrake", `${de3(100 * K.brake[0], 1)} %`);
+    text3("lfar", `${Math.round(mod(Math.atan2(far.s, far.c) / TAU * N5, N5))}`);
+    text3("llast", last?.real != null ? `Letzte Runde: gerechnet mit ${de3(last.told, 2)}, gemessen ${de3(last.real, 2)}.${last.wheel !== null && Math.abs(last.wheel) >= 0.5 ? ` Der Kessel stand beim Aufprall ${fields2(Math.round(Math.abs(last.wheel)))} anders als gerechnet.` : ""}` : "");
+    const P = L.filter((v) => v.real !== null), plot = $2("change"), W2 = Math.max(260, plot.clientWidth), H2 = 150, x0 = 34;
     if (P.length < 2) {
       plot.replaceChildren();
       return;
     }
-    const all2 = P.flatMap((v) => [v.told, v.real]), lo = Math.floor(Math.min(...all2) * 10) / 10, hi = Math.ceil(Math.max(...all2) * 10) / 10, dx = (W2 - x0 - 10) / Math.max(1, P.length - 1), x = (i) => x0 + 4 + i * dx, y = (v) => H - 6 - (v - lo) / (hi - lo) * (H - 14), ticks = Array.from({ length: Math.round((hi - lo) * 10) + 1 }, (_, i) => lo + i / 10).filter((_, i, v) => v.length < 6 || i % 2 === 0);
-    const marks = P.map((v, i) => `<rect class="hit" x="${(x(i) - dx / 2).toFixed(1)}" y="0" width="${dx.toFixed(1)}" height="${H}" fill="transparent" data-tip="${v.fresh ? "Erste Runde nach einer Pause: " : ""}gerechnet mit ${de2(v.told, 2)}, gemessen ${de2(v.real, 2)}"/><circle class="mark" cx="${x(i).toFixed(1)}" cy="${y(v.real).toFixed(1)}" r="4" fill="#1f1b16" stroke="#f7f0df" stroke-width="1.6" pointer-events="none"/>`).join("");
-    plot.innerHTML = `<svg viewBox="0 0 ${W2} ${H + 20}" role="img" aria-label="Tempo, bei dem die Kugel zu rollen beginnt, in den letzten ${P.length} Runden: gemessen und vorher gerechnet">${ticks.map((v) => `<path d="M${x0} ${y(v).toFixed(1)}H${W2}" stroke="#ddd0b3"/><text x="${x0 - 8}" y="${(y(v) + 5).toFixed(1)}" text-anchor="end">${de2(v, 1)}</text>`).join("")}${P.map((v, i) => v.fresh ? `<path d="M${(x(i) - dx / 2).toFixed(1)} 0V${H}" stroke="#a89a7c" stroke-dasharray="2 4"/>` : "").join("")}<path d="${P.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)} ${y(v.told).toFixed(1)}`).join("")}" fill="none" stroke="#b0182a" stroke-width="2" stroke-linejoin="round"/>${marks}<text x="${x0}" y="${H + 16}">vor ${P.length} Runden</text><text x="${W2}" y="${H + 16}" text-anchor="end">zuletzt</text></svg>`;
+    const all2 = P.flatMap((v) => [v.told, v.real]), lo = Math.floor(Math.min(...all2) * 10) / 10, hi = Math.ceil(Math.max(...all2) * 10) / 10, dx = (W2 - x0 - 10) / Math.max(1, P.length - 1), x = (i) => x0 + 4 + i * dx, y = (v) => H2 - 6 - (v - lo) / (hi - lo) * (H2 - 14), ticks = Array.from({ length: Math.round((hi - lo) * 10) + 1 }, (_, i) => lo + i / 10).filter((_, i, v) => v.length < 6 || i % 2 === 0);
+    const marks = P.map((v, i) => `<rect class="hit" x="${(x(i) - dx / 2).toFixed(1)}" y="0" width="${dx.toFixed(1)}" height="${H2}" fill="transparent" data-tip="${v.fresh ? "Erste Runde nach einer Pause: " : ""}gerechnet mit ${de3(v.told, 2)}, gemessen ${de3(v.real, 2)}"/><circle class="mark" cx="${x(i).toFixed(1)}" cy="${y(v.real).toFixed(1)}" r="4" fill="#1f1b16" stroke="#f7f0df" stroke-width="1.6" pointer-events="none"/>`).join("");
+    plot.innerHTML = `<svg viewBox="0 0 ${W2} ${H2 + 20}" role="img" aria-label="Tempo, bei dem die Kugel zu rollen beginnt, in den letzten ${P.length} Runden: gemessen und vorher gerechnet">${ticks.map((v) => `<path d="M${x0} ${y(v).toFixed(1)}H${W2}" stroke="#ddd0b3"/><text x="${x0 - 8}" y="${(y(v) + 5).toFixed(1)}" text-anchor="end">${de3(v, 1)}</text>`).join("")}${P.map((v, i) => v.fresh ? `<path d="M${(x(i) - dx / 2).toFixed(1)} 0V${H2}" stroke="#a89a7c" stroke-dasharray="2 4"/>` : "").join("")}<path d="${P.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)} ${y(v.told).toFixed(1)}`).join("")}" fill="none" stroke="#b0182a" stroke-width="2" stroke-linejoin="round"/>${marks}<text x="${x0}" y="${H2 + 16}">vor ${P.length} Runden</text><text x="${W2}" y="${H2 + 16}" text-anchor="end">zuletzt</text></svg>`;
   }
   function rounded(parts, whole) {
     const r = parts.map(Math.round);
@@ -17331,7 +18174,7 @@ html:not([data-web]) .web{display:none}
     return r;
   }
   function because(q, s, more, shares) {
-    const off = Math.abs(apart(s.touch.dir * (s.result - s.called.centre))), late = `${de2(Math.abs(q.late))} Sekunden ${q.late > 0 ? "sp\xE4ter" : "fr\xFCher"}`, after2 = apart((q.bounce ?? 0) + q.pockets), n = (v) => fields2(Math.round(Math.abs(v)));
+    const off = Math.abs(apart(s.touch.dir * (s.result - s.called.centre))), late = `${de3(Math.abs(q.late))} Sekunden ${q.late > 0 ? "sp\xE4ter" : "fr\xFCher"}`, after2 = apart((q.bounce ?? 0) + q.pockets), n = (v) => fields2(Math.round(Math.abs(v)));
     const ball = { moment: `Die Kugel prallte ${late} auf als gerechnet`, deflector: `Die Kugel traf eine andere Raute, ${late} als gerechnet`, "lap later": `Die Kugel lief einen Umlauf l\xE4nger als gerechnet`, "lap earlier": `Die Kugel fiel einen Umlauf fr\xFCher als gerechnet` }[q.kind];
     const all2 = [[q.ball, ball], [q.wheel, `Der Kessel bremste anders als vor der Ansage`], [after2, q.bounce !== null && Math.abs(q.bounce) > Math.abs(q.pockets) ? "Der Sprung von der Raute zum Zahlenkranz war anders als sonst" : `\xDCber die F\xE4cher lief die Kugel ${(more || after2) > 0 ? "weiter" : "k\xFCrzer"} als gerechnet`]], main = all2.reduce((a, b) => Math.abs(b[0]) > Math.abs(a[0]) ? b : a), why = main[1];
     const most = [shares[0] + shares[1], shares[2], shares[3]][all2.indexOf(main)];
@@ -17341,10 +18184,10 @@ html:not([data-web]) .web{display:none}
     const box = $2("course"), c = s.called, seq = sequence(layout), N5 = seq.length, L = s.line?.filter((p) => p.t >= 0 && p.t <= (s.rest ?? 9) + 0.2) ?? [];
     $2("coursebox").hidden = !c || L.length < 4;
     if (!c || L.length < 4) return;
-    const told = typical(c.way), W2 = Math.max(260, box.clientWidth), H = 210, x0 = 34, end = Math.max(told.time, L[L.length - 1].t, 1.5), A2 = Array.from(told.way, (w, i) => [i / 25, w - told.end]), B2 = L.map((p) => [p.t, c.miss - c.way + p.way]), all2 = [...A2, ...B2].map((p) => p[1]), lo = Math.min(...all2, -5) - 2, hi = Math.max(...all2, 5) + 2;
-    const x = (t) => x0 + (W2 - x0 - 6) * t / end, y = (v) => H - 8 - (v - lo) / (hi - lo) * (H - 16), line2 = (P) => P.map((p, i) => `${i ? "L" : "M"}${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}`).join(""), strips = [];
+    const told = typical(c.way), W2 = Math.max(260, box.clientWidth), H2 = 210, x0 = 34, end = Math.max(told.time, L[L.length - 1].t, 1.5), A2 = Array.from(told.way, (w, i) => [i / 25, w - told.end]), B2 = L.map((p) => [p.t, c.miss - c.way + p.way]), all2 = [...A2, ...B2].map((p) => p[1]), lo = Math.min(...all2, -5) - 2, hi = Math.max(...all2, 5) + 2;
+    const x = (t) => x0 + (W2 - x0 - 6) * t / end, y = (v) => H2 - 8 - (v - lo) / (hi - lo) * (H2 - 16), line2 = (P) => P.map((p, i) => `${i ? "L" : "M"}${x(p[0]).toFixed(1)} ${y(p[1]).toFixed(1)}`).join(""), strips = [];
     for (let k = Math.ceil((lo - REACH) / N5); k * N5 - REACH <= hi; k++) {
-      const top = Math.max(0, y(k * N5 + REACH + 0.5)), low = Math.min(H, y(k * N5 - REACH - 0.5));
+      const top = Math.max(0, y(k * N5 + REACH + 0.5)), low = Math.min(H2, y(k * N5 - REACH - 0.5));
       strips.push(`<rect x="${x0}" y="${top.toFixed(1)}" width="${W2 - x0}" height="${(low - top).toFixed(1)}" fill="#ecdcbf"/><text x="${x0 - 8}" y="${(y(k * N5) + 5).toFixed(1)}" text-anchor="end">${seq[c.centre]}</text>`);
     }
     const ticks = Array.from({ length: Math.floor(end / 0.5) + 1 }, (_, i) => i / 2).filter((t) => end < 3.2 || t % 1 === 0), dot = ([t, v], fill) => `<circle cx="${x(t).toFixed(1)}" cy="${y(v).toFixed(1)}" r="4.5" fill="${fill}" stroke="#f7f0df" stroke-width="2"/>`;
@@ -17352,11 +18195,11 @@ html:not([data-web]) .web{display:none}
       const i = P.findIndex((p) => p[0] >= t), v = i < 0 ? P[P.length - 1][1] : i ? P[i - 1][1] + (P[i][1] - P[i - 1][1]) * (t - P[i - 1][0]) / (P[i][0] - P[i - 1][0]) : P[0][1];
       return seq[mod(Math.round(c.centre + s.touch.dir * v), N5)];
     };
-    const wide = (W2 - x0 - 6) / (end * 10), hits = Array.from({ length: Math.floor(end * 10) + 1 }, (_, i) => i / 10).map((t) => `<g class="moment" data-tip="${de2(t)} s nach dem Aufprall: gerechnet \xFCber der ${under(A2, t)}, echt \xFCber der ${under(B2, t)}"><rect x="${(x(t) - wide / 2).toFixed(1)}" width="${wide.toFixed(1)}" height="${H}" fill="transparent"/><path d="M${x(t).toFixed(1)} 0V${H}" stroke="#1f1b16"/></g>`);
-    text2("ctold", `gerechnet, bis zur ${seq[c.centre]}`);
-    text2("creal", `echt, bis zur ${seq[s.result]}`);
-    text2("cstrip", `die ${seq[c.centre]} mit Nachbarn`);
-    box.innerHTML = `<svg viewBox="0 0 ${W2} ${H + 26}" role="img" aria-label="Weg der Kugel vom Aufprall bis ins Fach: gerechnet bis zur ${seq[c.centre]}, echt bis zur ${seq[s.result]}">${strips.join("")}<path d="M${x0} ${H}H${W2}" stroke="#a89a7c"/>${ticks.map((t) => `<text x="${x(t).toFixed(1)}" y="${H + 19}" text-anchor="${t ? "middle" : "start"}">${de2(t, t % 1 ? 1 : 0)}${t ? "" : " s"}</text>`).join("")}<path d="${line2(A2)}" fill="none" stroke="#b0182a" stroke-width="2" stroke-dasharray="6 5"/><path d="${line2(B2)}" fill="none" stroke="#1f1b16" stroke-width="2.6" stroke-linejoin="round"/>${dot(A2[A2.length - 1], "#b0182a")}${dot(B2[B2.length - 1], "#1f1b16")}${hits.join("")}</svg>`;
+    const wide = (W2 - x0 - 6) / (end * 10), hits = Array.from({ length: Math.floor(end * 10) + 1 }, (_, i) => i / 10).map((t) => `<g class="moment" data-tip="${de3(t)} s nach dem Aufprall: gerechnet \xFCber der ${under(A2, t)}, echt \xFCber der ${under(B2, t)}"><rect x="${(x(t) - wide / 2).toFixed(1)}" width="${wide.toFixed(1)}" height="${H2}" fill="transparent"/><path d="M${x(t).toFixed(1)} 0V${H2}" stroke="#1f1b16"/></g>`);
+    text3("ctold", `gerechnet, bis zur ${seq[c.centre]}`);
+    text3("creal", `echt, bis zur ${seq[s.result]}`);
+    text3("cstrip", `die ${seq[c.centre]} mit Nachbarn`);
+    box.innerHTML = `<svg viewBox="0 0 ${W2} ${H2 + 26}" role="img" aria-label="Weg der Kugel vom Aufprall bis ins Fach: gerechnet bis zur ${seq[c.centre]}, echt bis zur ${seq[s.result]}">${strips.join("")}<path d="M${x0} ${H2}H${W2}" stroke="#a89a7c"/>${ticks.map((t) => `<text x="${x(t).toFixed(1)}" y="${H2 + 19}" text-anchor="${t ? "middle" : "start"}">${de3(t, t % 1 ? 1 : 0)}${t ? "" : " s"}</text>`).join("")}<path d="${line2(A2)}" fill="none" stroke="#b0182a" stroke-width="2" stroke-dasharray="6 5"/><path d="${line2(B2)}" fill="none" stroke="#1f1b16" stroke-width="2.6" stroke-linejoin="round"/>${dot(A2[A2.length - 1], "#b0182a")}${dot(B2[B2.length - 1], "#1f1b16")}${hits.join("")}</svg>`;
   }
   var raw = [];
   function note(view2, o, countdown) {
@@ -17418,7 +18261,7 @@ html:not([data-web]) .web{display:none}
     const last = made ? live.memory.spins[live.memory.spins.length - 1] : engine.memory.spins.length > before ? engine.memory.spins[engine.memory.spins.length - 1] : null, off = last?.off ?? null;
     entry.off = off;
     after = { index: i, off, told: made, story, p: off === null ? null : p, centre: off === null ? [] : Array.from({ length: CENTRE }, (_, k) => mod(i - off - REACH + k, seq.length)) };
-    if (store === "real") {
+    if (store2 === "real") {
       log.push(entry);
       save("log", JSON.stringify(log.slice(-500)));
     }
@@ -17437,7 +18280,7 @@ html:not([data-web]) .web{display:none}
     btn.disabled = true;
     let t0 = 1e4, k = 0;
     const id = run;
-    const next = () => {
+    const next2 = () => {
       if (id !== run) {
         btn.disabled = false;
         return;
@@ -17452,7 +18295,7 @@ html:not([data-web]) .web{display:none}
       drawRecord();
       if (++k < n) {
         btn.textContent = `Runde ${k} von ${n}`;
-        setTimeout(next);
+        setTimeout(next2);
       } else {
         btn.textContent = "25 Runden simulieren";
         btn.disabled = false;
@@ -17461,7 +18304,7 @@ html:not([data-web]) .web{display:none}
         keep();
       }
     };
-    next();
+    next2();
   }
   $2("cam").onclick = () => start2("camera");
   $2("vid").onclick = () => $2("file").click();
@@ -17479,6 +18322,7 @@ html:not([data-web]) .web{display:none}
     replay.open();
   };
   $2("stop").onclick = stop;
+  $2("full2").onclick = () => cockpit.enter();
   $2("ok").onclick = () => {
     if (engine.live.result !== null) confirm(engine.live.result);
   };
@@ -17523,7 +18367,7 @@ html:not([data-web]) .web{display:none}
       engine = new SpinEngine(newMemory(layout));
       engine.lead = +$2("lead").value;
       keep();
-      if (store === "sim") {
+      if (store2 === "sim") {
         save("simseed", "0");
         newSimWheel();
       }
@@ -17549,7 +18393,7 @@ html:not([data-web]) .web{display:none}
   };
   sel("layout", layout, (v) => {
     layout = v;
-    use(store);
+    use(store2);
     if (source === "sim") newSimWheel();
   });
   sel("lead", load("lead") ?? "4", (v) => {
