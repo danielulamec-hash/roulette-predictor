@@ -12,7 +12,7 @@
 
 Seit dem 24.12.2026 macht eine lernende Steuerung die Ansagen: Sie hat keine festen Werte für den Tisch, sondern vergleicht nach jeder Runde ihre Rechnung mit dem, was wirklich war, und stellt sich neu ein. Alles läuft auf dem eigenen Gerät.
 
-Ein Vorteil gegenüber dem Zufall ist bisher nicht gezeigt: In 435 Runden, die sie nicht kannte, lag das Ergebnis 89-mal im Zentrum, Zufall träfe etwa 82-mal. Beim ersten Aufprall ist sie besser als Zufall: in 31 % der Runden auf 3 Fächer genau, Zufall 18,9 %.
+Ein Vorteil gegenüber dem Zufall ist bisher nicht bewiesen: In 177 Runden, die die jetzige Fassung nicht kannte, lag das Ergebnis 37-mal im Zentrum, Zufall träfe etwa 33-mal. Beim ersten Aufprall ist sie klar besser als Zufall: Auf 3 Fächer genau stimmt er in 35 von 100 Runden bei der Ansage, in 61 kurz vor Setzschluss und in 80 drei Sekunden vor dem Aufprall. Zufall wären 19.
 
 Am iPhone: in Safari auf Teilen tippen, dann „Zum Home-Bildschirm“. Danach läuft die Seite auch ohne Netz, samt den Filmen, die schon einmal angesehen wurden. Kamerabilder und Videos bleiben auf dem Gerät.
 
