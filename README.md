@@ -12,7 +12,7 @@
 
 Seit dem 24.12.2026 macht eine lernende Steuerung die Ansagen: Sie hat keine festen Werte für den Tisch, sondern vergleicht nach jeder Runde ihre Rechnung mit dem, was wirklich war, und stellt sich neu ein. Alles läuft auf dem eigenen Gerät.
 
-Ein Vorteil gegenüber dem Zufall ist bisher nicht bewiesen: In 177 Runden, die die jetzige Fassung nicht kannte, lag das Ergebnis 37-mal im Zentrum, Zufall träfe etwa 33-mal. Beim ersten Aufprall ist sie klar besser als Zufall: Auf 3 Fächer genau stimmt er in 35 von 100 Runden bei der Ansage, in 61 kurz vor Setzschluss und in 80 drei Sekunden vor dem Aufprall. Zufall wären 19.
+Gezählt an 1.331 Runden, die die jetzige Fassung vorher nicht kannte: Der erste Aufprall stimmt auf 3 Fächer genau in 43 von 100 Runden bei der Ansage, in 70 kurz vor Setzschluss und in 84 drei Sekunden vor dem Aufprall, Zufall wären 19. Das Ergebnis lag 1,2 Sekunden vor Setzschluss 327-mal von 1.317 im Zentrum, Zufall träfe etwa 249-mal. Dass beides besser ist als Raten, haben die Fassungen davor nach Regeln bewiesen, die vor der ersten Runde feststanden. Es gilt für diesen einen Demo-Tisch, gerechnet aus Aufnahmen und ohne Geld. Ein anderer Kessel ist nicht gemessen.
 
 Am iPhone: in Safari auf Teilen tippen, dann „Zum Home-Bildschirm“. Danach läuft die Seite auch ohne Netz, samt den Filmen, die schon einmal angesehen wurden. Kamerabilder und Videos bleiben auf dem Gerät.
 
